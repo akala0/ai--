@@ -1,0 +1,232 @@
+
+<style>
+  :root { --gap: 12px; --r: 10px; }
+  .wrap { padding: 20px 0; font-size: 13px; }
+  .title { text-align:center; font-size:22px; font-weight:500; color:var(--color-text-primary); letter-spacing:-0.5px; margin-bottom:4px; }
+  .subtitle { text-align:center; font-size:13px; color:var(--color-text-secondary); margin-bottom:24px; }
+  .pill { display:inline-block; background:var(--color-background-info); color:var(--color-text-info); border-radius:20px; padding:5px 18px; font-size:13px; font-weight:500; margin-bottom:28px; }
+  .pill-wrap { text-align:center; }
+  .layer { display:flex; gap:20px; align-items:flex-start; margin-bottom:8px; }
+  .layer-label { min-width:68px; text-align:right; padding-top:14px; flex-shrink:0; }
+  .layer-name { font-size:13px; font-weight:500; color:var(--color-text-primary); }
+  .layer-desc { font-size:11px; color:var(--color-text-secondary); margin-top:2px; }
+  .layer-cards { display:grid; gap:var(--gap); flex:1; }
+  .cols-2 { grid-template-columns: 1fr 1fr; }
+  .cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cols-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+  .card { border-radius:var(--r); padding:12px 14px; border:0.5px solid var(--color-border-tertiary); position:relative; cursor:pointer; transition:border-color .2s, transform .15s; }
+  .card:hover { border-color:var(--color-border-secondary); transform:translateY(-1px); }
+  .card-label { font-size:10px; font-weight:500; letter-spacing:.08em; text-transform:uppercase; margin-bottom:4px; }
+  .card-title { font-size:14px; font-weight:500; color:var(--color-text-primary); margin-bottom:4px; line-height:1.3; }
+  .card-desc { font-size:11px; color:var(--color-text-secondary); line-height:1.5; margin-bottom:8px; }
+  .tags { display:flex; flex-wrap:wrap; gap:4px; }
+  .tag { font-size:10px; font-family:var(--font-mono); background:var(--color-background-secondary); border:0.5px solid var(--color-border-tertiary); border-radius:4px; padding:2px 6px; color:var(--color-text-secondary); }
+  .arrow-row { text-align:center; color:var(--color-text-tertiary); font-size:18px; margin:4px 0; padding-left:88px; }
+
+  /* Color themes */
+  .c-slate .card-label { color:#6b7ca4; }
+  .c-slate { background:color-mix(in srgb, var(--color-background-secondary) 80%, #3d4f7c 20%); }
+  .c-brown .card-label { color:#9b7356; }
+  .c-brown { background:color-mix(in srgb, var(--color-background-secondary) 75%, #7c4e2d 25%); }
+  .c-teal .card-label { color:#2e8a6e; }
+  .c-teal { background:color-mix(in srgb, var(--color-background-secondary) 75%, #1a6652 25%); }
+  .c-green .card-label { color:#3a7a4a; }
+  .c-green { background:color-mix(in srgb, var(--color-background-secondary) 75%, #2a5a36 25%); }
+
+  /* Context window section */
+  .ctx-box { border:0.5px dashed var(--color-border-secondary); border-radius:12px; padding:14px; flex:1; }
+  .ctx-header { font-size:11px; font-weight:500; color:var(--color-text-secondary); text-transform:uppercase; letter-spacing:.08em; margin-bottom:10px; }
+  .ctx-header span { font-size:13px; font-weight:500; color:var(--color-text-primary); text-transform:none; letter-spacing:0; margin-left:8px; }
+  .ctx-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-bottom:10px; }
+  .ctx-cell { background:var(--color-background-secondary); border-radius:8px; padding:10px 12px; border:0.5px solid var(--color-border-tertiary); }
+  .ctx-num { font-size:18px; font-weight:500; color:var(--color-text-secondary); }
+  .ctx-cell-title { font-size:12px; font-weight:500; color:var(--color-text-primary); margin:2px 0; }
+  .ctx-cell-sub { font-size:10px; color:var(--color-text-secondary); font-family:var(--font-mono); }
+  .ctx-model { font-size:12px; color:var(--color-text-secondary); background:var(--color-background-secondary); border-radius:6px; padding:8px 12px; border:0.5px solid var(--color-border-tertiary); line-height:1.6; }
+  .ctx-mono { font-family:var(--font-mono); font-size:11px; color:var(--color-text-info); }
+
+  /* Layer 4 */
+  .l4-grid { display:grid; grid-template-columns:1fr 1fr; gap:var(--gap); flex:1; }
+
+  @media (max-width: 540px) {
+    .cols-2, .cols-3, .cols-4, .ctx-grid, .l4-grid { grid-template-columns:1fr; }
+    .layer { flex-direction:column; }
+    .layer-label { text-align:left; padding-top:0; }
+    .arrow-row { padding-left:0; }
+  }
+</style>
+
+<div class="wrap">
+  <h1 class="title">Claudio</h1>
+  <p class="subtitle">Personal AI Radio Station — Architecture Blueprint</p>
+  <div class="pill-wrap"><span class="pill">Personal AI DJ · Reads your taste → Plans sound → Broadcasts like a DJ</span></div>
+
+  <!-- Layer 1 -->
+  <div class="layer">
+    <div class="layer-label">
+      <div class="layer-name">Layer 1</div>
+      <div class="layer-desc">External context</div>
+    </div>
+    <div class="layer-cards cols-2">
+      <div class="card c-slate" onclick="sendPrompt('Tell me more about how Claudio uses taste files like taste.md and playlists.json')">
+        <div class="card-label">USER/</div>
+        <div class="card-title">User Flavor Files</div>
+        <div class="card-desc">Files that make Claudio truly yours</div>
+        <div class="tags">
+          <span class="tag">taste.md</span>
+          <span class="tag">routines.md</span>
+          <span class="tag">playlists.json</span>
+          <span class="tag">mood-rules.md</span>
+        </div>
+      </div>
+      <div class="card c-slate" onclick="sendPrompt('How does Claudio use Claude Code as its brain and what does --output json do?')">
+        <div class="card-label">BRAIN</div>
+        <div class="card-title">Claude Code</div>
+        <div class="card-desc">Subprocess call · Max subscription, no API key needed</div>
+        <div class="tags">
+          <span class="tag">claude -p</span>
+          <span class="tag">--output json</span>
+        </div>
+      </div>
+      <div class="card c-slate" onclick="sendPrompt('What does the NeteaseCloudMusicApi provide for Claudio — search, lyrics, and recommendations?')">
+        <div class="card-label">MUSIC</div>
+        <div class="card-title">NeteaseCloudMusicApi</div>
+        <div class="card-desc">Song search · Direct links · Lyrics · Recommendations</div>
+        <div class="tags">
+          <span class="tag">search</span>
+          <span class="tag">song_url</span>
+          <span class="tag">lyric</span>
+          <span class="tag">recommend</span>
+        </div>
+      </div>
+      <div class="card c-slate" onclick="sendPrompt('How does the Voice / IO layer use Fish TTS, Lark, weather, and UPnP for living room playback?')">
+        <div class="card-label">VOICE · I/O</div>
+        <div class="card-title">Fish · Feishu · Weather · UPnP</div>
+        <div class="card-desc">Voice · Schedule · Weather · Living room playback</div>
+        <div class="tags">
+          <span class="tag">fish tts</span>
+          <span class="tag">lark</span>
+          <span class="tag">weather</span>
+          <span class="tag">Naim</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row">↓</div>
+
+  <!-- Layer 2 -->
+  <div class="layer">
+    <div class="layer-label">
+      <div class="layer-name">Layer 2</div>
+      <div class="layer-desc">Local brain</div>
+    </div>
+    <div class="layer-cards cols-3">
+      <div class="card c-brown" onclick="sendPrompt('How does router.js decide between simple commands, NCM music, and Claude natural language?')">
+        <div class="card-label">ROUTER.JS</div>
+        <div class="card-title">Intent Router</div>
+        <div class="card-desc">Simple commands → direct · Music → NCM · Natural language → Claude</div>
+      </div>
+      <div class="card c-brown" onclick="sendPrompt('How does context.js assemble the system prompt from taste, routines, environment, and history?')">
+        <div class="card-label">CONTEXT.JS</div>
+        <div class="card-title">Prompt Assembler</div>
+        <div class="card-desc">taste + routines + environment + history → system prompt</div>
+      </div>
+      <div class="card c-brown" onclick="sendPrompt('What does claude.js do as the brain adapter — spawning subprocesses and parsing say, play[], reason, segue?')">
+        <div class="card-label">CLAUDE.JS</div>
+        <div class="card-title">Brain Adapter</div>
+        <div class="card-desc">Spawn subprocess · Parse {say, play[], reason, segue}</div>
+      </div>
+      <div class="card c-brown" onclick="sendPrompt('How does scheduler.js manage 07:00 planning, morning check-ins, and calendar hooks?')">
+        <div class="card-label">SCHEDULER.JS</div>
+        <div class="card-title">Rhythm Controller</div>
+        <div class="card-desc">07:00 planning · 09:00 morning · Hourly mood check · Calendar hook</div>
+      </div>
+      <div class="card c-brown" onclick="sendPrompt('How does tts.js pipeline speech from Fish Audio through cache to /tts/<hash>.mp3?')">
+        <div class="card-label">TTS.JS</div>
+        <div class="card-title">Voice Pipeline</div>
+        <div class="card-desc">Fish Audio → cache/tts/*.mp3 → /tts/&lt;hash&gt;.mp3</div>
+      </div>
+      <div class="card c-brown" onclick="sendPrompt('What does state.db store — messages, plays, plan, prefs — and how does it persist across restarts?')">
+        <div class="card-label">STATE.DB</div>
+        <div class="card-title">State · Memory</div>
+        <div class="card-desc">messages · plays · plan · prefs — persists across restarts</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row">↓</div>
+
+  <!-- Layer 3 -->
+  <div class="layer">
+    <div class="layer-label">
+      <div class="layer-name">Layer 3</div>
+      <div class="layer-desc">Runtime assembly</div>
+    </div>
+    <div class="ctx-box">
+      <div class="ctx-header">CONTEXT WINDOW <span>Assembly box · 6 fragments glued into prompt on every trigger</span></div>
+      <div class="ctx-grid">
+        <div class="ctx-cell">
+          <div class="ctx-num">①</div>
+          <div class="ctx-cell-title">System prompt</div>
+          <div class="ctx-cell-sub">prompts/dj-persona.md</div>
+        </div>
+        <div class="ctx-cell">
+          <div class="ctx-num">②</div>
+          <div class="ctx-cell-title">User taste</div>
+          <div class="ctx-cell-sub">user/*.md</div>
+        </div>
+        <div class="ctx-cell">
+          <div class="ctx-num">③</div>
+          <div class="ctx-cell-title">Environment inject</div>
+          <div class="ctx-cell-sub">weather · calendar · now</div>
+        </div>
+        <div class="ctx-cell">
+          <div class="ctx-num">④</div>
+          <div class="ctx-cell-title">Retrieved memory</div>
+          <div class="ctx-cell-sub">state.db · plays</div>
+        </div>
+        <div class="ctx-cell">
+          <div class="ctx-num">⑤</div>
+          <div class="ctx-cell-title">User input / tool results</div>
+          <div class="ctx-cell-sub">/api/chat · ncm search</div>
+        </div>
+        <div class="ctx-cell">
+          <div class="ctx-num">⑥</div>
+          <div class="ctx-cell-title">Execution trace</div>
+          <div class="ctx-cell-sub">scheduler · webhook</div>
+        </div>
+      </div>
+      <div class="ctx-model">
+        <strong>MODEL · Forward pass</strong> &nbsp;<span class="ctx-mono">compute(fragments) → {say, play[], reason, segue}</span><br>
+        → NCM parse queue &nbsp;·&nbsp; TTS synthesize say &nbsp;·&nbsp; WS push now-playing
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row">↓</div>
+
+  <!-- Layer 4 -->
+  <div class="layer">
+    <div class="layer-label">
+      <div class="layer-name">Layer 4</div>
+      <div class="layer-desc">Interaction surface</div>
+    </div>
+    <div class="l4-grid">
+      <div class="card c-teal" onclick="sendPrompt('How is the Claudio Progressive Web App structured — Player, Profile, Settings views, and the service worker prefetch?')">
+        <div class="card-label">PWA · LOCALHOST:8080</div>
+        <div class="card-title">Progressive Web App</div>
+        <div class="card-desc">Player / Profile / Settings — three views · Single &lt;audio&gt; · WS stream chat · SW cache shell · prefetch 10s</div>
+      </div>
+      <div class="card c-teal" onclick="sendPrompt('Explain the 6-endpoint HTTP contract between the PWA and server — chat, next, now, taste, plan, and stream.')">
+        <div class="card-label">HTTP CONTRACT</div>
+        <div class="card-title">PWA ↔ Server: 6 routes</div>
+        <div class="card-desc">
+          <span class="ctx-mono">POST /api/chat &nbsp;·&nbsp; GET /api/now</span><br>
+          <span class="ctx-mono">GET /api/next &nbsp;·&nbsp; GET /api/taste</span><br>
+          <span class="ctx-mono">GET /api/plan/today &nbsp;·&nbsp; WS /stream</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

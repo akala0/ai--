@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claudio — AI 电台</title>
+
+<style>
+:root {
+  --bg:        #f5f0e8;
+  --surface:   #faf7f2;
+  --surface-2: #ede6d9;
+  --line:      rgba(0,0,0,0.08);
+  --line-soft: rgba(0,0,0,0.05);
+  --ink:       #1a1815;
+  --ink-2:     #5c5548;
+  --ink-3:     #8c8578;
+  --accent:    #b8860b;
+  --accent-weak: rgba(184,134,11,0.10);
+  --shadow:    0 30px 80px -20px rgba(20,20,30,.15), 0 10px 30px -15px rgba(20,20,30,.10);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Lantinghei SC", "Helvetica Neue", "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", "Source Code Pro", ui-monospace, monospace;
+}
+[data-theme="dark"] {
+  --bg:        #0a0c14;
+  --surface:   #11141d;
+  --surface-2: #191d28;
+  --line:      rgba(255,255,255,0.06);
+  --line-soft: rgba(255,255,255,0.04);
+  --ink:       #e8e6e3;
+  --ink-2:     #989590;
+  --ink-3:     #5c5852;
+  --accent:    #d4a853;
+  --accent-weak: rgba(212,168,83,0.12);
+  --shadow:    0 40px 100px -20px rgba(0,0,0,.7), 0 10px 40px -15px rgba(0,0,0,.5);
+}
+* { box-sizing: border-box; }
+::selection { background: var(--accent-weak); color: var(--ink); }
+html, body { margin:0; padding:0; height:100%; font-family:var(--font-sans); color:var(--ink); -webkit-font-smoothing:antialiased; }
+
+html.electron { height: 100vh; overflow: hidden; }
+html.electron body { display: block; background: var(--bg); height: 100vh; overflow: hidden; margin: 0; padding: 0; }
+html.electron #root { width: 100%; height: 100vh; overflow: hidden; }
+html.electron .widget, html.electron .widget.mini, html.electron .widget.expanded {
+  width: 100% !important; height: 100vh !important; max-width: none !important;
+  border-radius: 0 !important; box-shadow: none !important; overflow: hidden !important; transition: none !important;
+}
+html.electron .tl-dots { display: none !important; }
+html.electron .widget-size-btn { display: none !important; }
+html.electron .titlebar, html.electron .settings-header { padding-left: 72px !important; -webkit-app-region: drag; }
+html.electron .titlebar button, html.electron .theme-pill, html.electron .settings-header button, html.electron .settings-header a { -webkit-app-region: no-drag; }
+
+body {
+  background:
+    radial-gradient(ellipse at 20% 15%, rgba(212,168,83,0.07), transparent 55%),
+    radial-gradient(ellipse at 80% 80%, rgba(100,140,180,0.05), transparent 55%),
+    var(--bg);
+  background-attachment: fixed;
+  display: grid; place-items: center; min-height: 100vh;
+}
+.widget {
+  position: relative; background: var(--surface); border-radius: 20px;
+  box-shadow: 0 0 0 0.5px rgba(255,255,255,.08), 0 0 0 0.5px rgba(0,0,0,.35), var(--shadow);
+  overflow: hidden; display: flex; flex-direction: column;
+  transition: width .35s cubic-bezier(.3,.7,.3,1), height .35s cubic-bezier(.3,.7,.3,1);
+}
+.widget.mini     { width:340px; height:260px; }
+.widget.expanded { width:440px; height:min(780px, calc(100dvh - 40px)); }
+.widget.mini .tab-panel,.widget.mini .footer { display:none; }
+.widget.mini .hero { flex:1 1 auto; display:flex; flex-direction:column; justify-content:center; padding:10px 20px; text-align:center; border-bottom:0; }
+.widget.mini .hero-status { display:none; }
+.widget.mini .clock { font-size:68px; justify-content:center; }
+.widget.mini .clock .sep,
+.widget.mini .clock .sec { display:none; }
+.widget.mini .clock-sub { display:none; }
+.widget.mini .clock-mood { display:none; }
+.widget.mini .player { padding:10px 18px 14px; gap:10px; flex-shrink:0; border-top:0.5px solid var(--line-soft); }
+.widget.mini .player-top { flex-direction:row; align-items:center; gap:10px; text-align:left; }
+.widget.mini .player-top .equalizer { display:none; }
+.widget.mini .vol { display:none; }
+.widget.mini .cast-row { display:none; }
+.widget.mini .track-info { text-align:left; flex:1; min-width:0; }
+.widget.mini .track-title { font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.widget.mini .track-artist { font-size:11.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.widget.mini .player-top .transport { display:flex; gap:4px; flex-shrink:0; }
+.widget.mini .player-top .transport .tr-btn { width:30px; height:30px; }
+.widget.mini .player-top .transport .tr-btn.play { width:32px; height:32px; }
+.widget.mini .track-feedback { display:none; }
+.widget.mini .progress-times { display:none; }
+
+.titlebar { display:flex; align-items:center; gap:8px; padding:10px 12px 8px; border-bottom:0.5px solid var(--line-soft); flex-shrink:0; }
+.tl-dots { display:flex; gap:6px; }
+.tl-dot { width:11px; height:11px; border-radius:50%; border:0.5px solid rgba(0,0,0,.12); }
+.tl-dot.r { background:#ff5f57; } .tl-dot.y { background:#febc2e; } .tl-dot.g { background:#28c840; }
+.title-name { font-family:var(--font-mono); font-size:10px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-3); margin-left:6px; white-space:nowrap; }
+.title-right { margin-left:auto; display:flex; align-items:center; gap:10px; flex-shrink:0; }
+.theme-pill { display:flex; background:var(--surface-2); border-radius:999px; padding:2px; border:0.5px solid var(--line); }
+.theme-pill button { appearance:none; border:0; background:transparent; font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-3); padding:4px 8px; min-width:22px; border-radius:999px; cursor:pointer; transition:background .18s,color .18s; }
+.theme-pill button.active { background:var(--ink); color:var(--surface); }
+.size-toggle { appearance:none; border:0; background:transparent; color:var(--ink-3); width:22px; height:22px; border-radius:6px; cursor:pointer; display:grid; place-items:center; }
+.size-toggle:hover { background:var(--surface-2); color:var(--ink); }
+
+.hero { position:relative; padding:24px 22px 22px; border-bottom:0.5px solid var(--line-soft); flex-shrink:0; overflow:hidden; }
+.widget.expanded .hero { padding:40px 28px 32px; }
+.hero-status { display:flex; align-items:center; justify-content:space-between; font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-3); margin-bottom:14px; white-space:nowrap; }
+.hero-status .dot { display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--accent); margin-right:6px; vertical-align:middle; box-shadow:0 0 0 3px color-mix(in oklch,var(--accent) 25%,transparent); animation:pulse 2.2s ease-in-out infinite; }
+@keyframes pulse { 0%,100%{box-shadow:0 0 0 3px color-mix(in oklch,var(--accent) 20%,transparent);} 50%{box-shadow:0 0 0 6px color-mix(in oklch,var(--accent) 5%,transparent);} }
+.clock { font-family:var(--font-mono); font-weight:200; font-size:64px; letter-spacing:-0.04em; color:var(--ink); line-height:1; font-variant-numeric:tabular-nums; display:flex; align-items:baseline; gap:4px; }
+.widget.expanded .clock { font-size:88px; }
+.clock .sep { opacity:.28; animation:blink 2s steps(2) infinite; }
+.clock .sec { font-size:22px; color:var(--ink-3); margin-left:8px; font-weight:300; }
+.widget.expanded .clock .sec { font-size:30px; }
+@keyframes blink { 50%{opacity:.1;} }
+.clock-sub { margin-top:8px; display:flex; align-items:baseline; justify-content:space-between; font-family:var(--font-sans); font-size:13px; color:var(--ink-2); }
+.clock-sub .date { font-family:var(--font-mono); font-size:11px; color:var(--ink-3); letter-spacing:.05em; }
+.clock-mood { margin-top:4px; font-family:var(--font-sans); font-size:12px; color:var(--ink-3); letter-spacing:.02em; text-transform:lowercase; }
+
+.player { padding:14px 18px 10px; display:flex; flex-direction:column; gap:10px; flex-shrink:0; border-bottom:0.5px solid var(--line-soft); }
+.player-top { display:flex; align-items:center; gap:10px; }
+.equalizer { display:flex; align-items:end; gap:2px; width:16px; height:14px; }
+.equalizer i { display:block; width:2px; background:var(--accent); border-radius:1px; animation:eq 1.2s ease-in-out infinite; }
+.equalizer i:nth-child(1){height:40%;animation-delay:-.3s;} .equalizer i:nth-child(2){height:80%;animation-delay:-.6s;}
+.equalizer i:nth-child(3){height:55%;animation-delay:-.9s;} .equalizer i:nth-child(4){height:90%;}
+@keyframes eq{0%,100%{transform:scaleY(.3);}50%{transform:scaleY(1);}}
+.player.paused .equalizer i { animation-play-state:paused; transform:scaleY(.3); }
+.track-info { min-width:0; flex:1; }
+.track-title { font-size:13px; font-weight:500; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.track-artist { font-size:11.5px; color:var(--ink-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.track-state { font-family:var(--font-mono); font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-3); margin-top:2px; }
+.transport { display:flex; align-items:center; gap:4px; }
+.tr-btn { appearance:none; border:0; background:transparent; width:28px; height:28px; border-radius:8px; color:var(--ink-2); display:grid; place-items:center; cursor:pointer; transition:background .15s,color .15s; }
+.tr-btn:hover { background:var(--surface-2); color:var(--ink); }
+.tr-btn.play { background:var(--ink); color:var(--surface); width:30px; height:30px; }
+.tr-btn.play:hover { opacity:.88; }
+.track-feedback { display:flex; gap:2px; flex-shrink:0; }
+.fb-btn { appearance:none; border:0; background:transparent; width:26px; height:26px; border-radius:6px; color:var(--ink-3); display:grid; place-items:center; cursor:pointer; transition:background .15s,color .15s; }
+.fb-btn:hover { background:var(--surface-2); color:var(--ink-2); }
+.fb-btn.liked { color:var(--accent); }
+.fb-btn.liked:hover { color:var(--accent); opacity:.8; }
+.fb-btn.disliked { color:#8b4444; }
+.fb-btn.disliked:hover { color:#8b4444; opacity:.8; }
+.progress { height:3px; background:var(--surface-2); border-radius:999px; overflow:hidden; cursor:pointer; }
+.progress i { display:block; height:100%; background:var(--ink); border-radius:999px; transition:width .3s linear; }
+.progress-times { display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:10px; color:var(--ink-3); letter-spacing:.05em; }
+.vol { display:flex; align-items:center; gap:6px; color:var(--ink-3); }
+.vol input[type=range] { appearance:none; -webkit-appearance:none; flex:1; min-width:0; height:3px; background:var(--surface-2); border-radius:999px; outline:none; }
+.vol input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:10px; height:10px; border-radius:50%; background:var(--ink); cursor:pointer; }
+
+.tab-panel { flex:1 1 auto; display:flex; flex-direction:column; min-height:0; border-bottom:0.5px solid var(--line-soft); }
+.tab-bar { display:flex; padding:8px 14px 0; gap:4px; align-items:center; flex-shrink:0; }
+.tab-btn { appearance:none; border:0; background:transparent; padding:8px 10px 9px; font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-3); cursor:pointer; position:relative; display:flex; align-items:center; gap:6px; white-space:nowrap; transition:color .15s; }
+.tab-btn:hover { color:var(--ink-2); }
+.tab-btn.active { color:var(--ink); }
+.tab-btn.active::after { content:''; position:absolute; left:10px; right:10px; bottom:-0.5px; height:1.5px; background:var(--accent); border-radius:1px; }
+.tab-btn .count { font-family:var(--font-mono); font-size:8.5px; padding:2px 5px; border-radius:999px; background:var(--surface-2); color:var(--ink-3); letter-spacing:0.05em; }
+.tab-btn.active .count { background:var(--accent-weak); color:var(--accent); }
+.tab-body { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; border-top:0.5px solid var(--line-soft); }
+.queue { flex:1 1 auto; display:flex; flex-direction:column; min-height:0; }
+.queue-list { flex:1 1 auto; min-height:0; overflow-y:auto; padding:8px 10px 10px; scrollbar-width:thin; scrollbar-color:var(--line) transparent; }
+.queue-list::-webkit-scrollbar { width:6px; }
+.queue-list::-webkit-scrollbar-thumb { background:var(--line); border-radius:999px; }
+.queue-row { display:grid; grid-template-columns:18px 1fr auto; align-items:center; gap:10px; padding:7px 8px; border-radius:8px; font-size:12px; color:var(--ink-2); cursor:pointer; transition:background .12s; }
+.queue-row:hover { background:var(--surface-2); }
+.queue-row.now { background:var(--accent-weak); color:var(--ink); }
+.queue-row.now .q-idx { color:var(--accent); }
+.q-idx { font-family:var(--font-mono); font-size:10px; color:var(--ink-3); text-align:center; }
+.q-main { min-width:0; display:flex; flex-direction:column; }
+.q-title { color:var(--ink); font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:12.5px; }
+.queue-row:not(.now) .q-title { font-weight:400; }
+.q-artist { font-size:10.5px; color:var(--ink-3); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.q-dur { font-family:var(--font-mono); font-size:10px; color:var(--ink-3); }
+
+.chat { flex:1 1 auto; display:flex; flex-direction:column; min-height:0; }
+.session-ctx-bar { padding:6px 14px; border-bottom:0.5px solid var(--line-soft); background:var(--surface-2); font-size:10.5px; color:var(--ink-2); display:flex; align-items:baseline; gap:6px; flex-shrink:0; }
+.session-ctx-bar .ctx-label { font-family:var(--font-mono); font-size:8.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); flex-shrink:0; }
+.session-ctx-bar .ctx-text { font-style:italic; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.chat-scroll { flex:1 1 auto; min-height:0; overflow-y:auto; padding:10px 18px 10px; scrollbar-width:thin; scrollbar-color:var(--line) transparent; display:flex; flex-direction:column; gap:10px; }
+.chat-scroll::-webkit-scrollbar { width:6px; }
+.chat-scroll::-webkit-scrollbar-thumb { background:var(--line); border-radius:999px; }
+.msg { display:flex; gap:8px; font-size:12.5px; line-height:1.5; }
+.msg.user { justify-content:flex-end; }
+.msg .bubble { background:var(--surface-2); color:var(--ink); padding:8px 11px; border-radius:12px; max-width:78%; border-top-left-radius:4px; }
+.msg.user .bubble { background:var(--ink); color:var(--surface); border-top-left-radius:12px; border-top-right-radius:4px; }
+.msg .avatar { width:24px; height:24px; border-radius:50%; flex-shrink:0; background:var(--accent); display:grid; place-items:center; color:var(--surface); font-size:10px; font-weight:600; font-family:var(--font-mono); }
+.msg .time { font-family:var(--font-mono); font-size:9px; color:var(--ink-3); align-self:flex-end; letter-spacing:.05em; padding-bottom:4px; }
+.chat-input-row { display:flex; align-items:center; gap:8px; padding:10px 14px 12px; border-top:0.5px solid var(--line-soft); }
+.chat-input-row input { flex:1; appearance:none; border:0.5px solid var(--line); background:var(--surface-2); border-radius:999px; padding:8px 14px; font-family:var(--font-sans); font-size:12.5px; color:var(--ink); outline:none; }
+.chat-input-row input::placeholder { color:var(--ink-3); }
+.chat-input-row input:focus { border-color:var(--ink-3); background:var(--surface); }
+.send-btn { appearance:none; border:0; width:30px; height:30px; border-radius:50%; background:var(--ink); color:var(--surface); display:grid; place-items:center; cursor:pointer; transition:opacity .15s; flex-shrink:0; }
+.send-btn:hover { opacity:.88; }
+.send-btn:disabled { opacity:.3; cursor:not-allowed; }
+.dj-bar { padding:8px 18px; border-top:0.5px solid var(--line-soft); display:flex; align-items:center; gap:8px; font-size:11.5px; color:var(--ink-2); flex-shrink:0; }
+.dj-bar .dj-dot { width:6px; height:6px; border-radius:50%; background:var(--accent); flex-shrink:0; box-shadow:0 0 0 3px color-mix(in oklch,var(--accent) 25%,transparent); animation:pulse 2.2s ease-in-out infinite; }
+.dj-bar .dj-dot.idle { animation:none; background:var(--ink-3); box-shadow:none; }
+.dj-bar .dj-text { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-style:italic; color:var(--ink-2); font-size:11.5px; }
+.dj-bar .dj-agent { font-family:var(--font-mono); font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-3); flex-shrink:0; }
+
+.footer { display:flex; justify-content:space-between; align-items:center; padding:7px 14px; font-family:var(--font-mono); font-size:8.5px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-3); border-top:0.5px solid var(--line-soft); flex-shrink:0; }
+
+/* Settings */
+.settings-panel { position:absolute; inset:0; z-index:20; background:var(--surface); display:flex; flex-direction:column; transform:translateX(100%); transition:transform .3s cubic-bezier(.3,.7,.3,1); }
+.settings-panel.open { transform:translateX(0); }
+.settings-header { display:flex; align-items:center; gap:10px; padding:10px 14px 9px; border-bottom:0.5px solid var(--line-soft); flex-shrink:0; }
+.settings-back { appearance:none; border:0; background:transparent; color:var(--ink-3); width:28px; height:28px; border-radius:8px; cursor:pointer; display:grid; place-items:center; }
+.settings-back:hover { background:var(--surface-2); color:var(--ink); }
+.settings-title { font-family:var(--font-mono); font-size:10px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-3); flex:1; }
+.settings-scroll { flex:1; overflow-y:auto; padding:4px 0 16px; scrollbar-width:thin; scrollbar-color:var(--line) transparent; }
+.settings-scroll::-webkit-scrollbar { width:4px; }
+.settings-scroll::-webkit-scrollbar-thumb { background:var(--line); border-radius:999px; }
+.settings-section { padding:14px 18px 6px; }
+.settings-section + .settings-section { border-top:0.5px solid var(--line-soft); }
+.settings-section-label { font-family:var(--font-mono); font-size:9px; letter-spacing:0.18em; text-transform:uppercase; color:var(--ink-3); margin-bottom:12px; }
+.settings-row { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+.settings-row-label { font-size:12.5px; color:var(--ink); flex:1; }
+.settings-row-sub { font-size:10.5px; color:var(--ink-3); margin-top:1px; }
+.settings-input { appearance:none; border:0.5px solid var(--line); background:var(--surface-2); border-radius:8px; padding:6px 10px; font-family:var(--font-sans); font-size:12px; color:var(--ink); outline:none; width:70px; text-align:center; }
+.settings-input:focus { border-color:var(--ink-3); background:var(--surface); }
+.settings-input.full { width:100%; text-align:left; box-sizing:border-box; }
+.settings-select { appearance:none; border:0.5px solid var(--line); background:var(--surface-2); border-radius:8px; padding:6px 28px 6px 10px; font-family:var(--font-sans); font-size:12px; color:var(--ink); outline:none; cursor:pointer; background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 9px center; }
+.settings-select:focus { border-color:var(--ink-3); }
+.settings-pill { display:flex; background:var(--surface-2); border-radius:999px; padding:2px; border:0.5px solid var(--line); flex-shrink:0; }
+.settings-pill button { appearance:none; border:0; background:transparent; font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.06em; color:var(--ink-3); padding:4px 10px; border-radius:999px; cursor:pointer; transition:background .15s,color .15s; white-space:nowrap; }
+.settings-pill button.active { background:var(--ink); color:var(--surface); }
+.settings-textarea { width:100%; appearance:none; border:0.5px solid var(--line); background:var(--surface-2); border-radius:10px; padding:9px 12px; font-family:var(--font-sans); font-size:12px; color:var(--ink); outline:none; resize:vertical; min-height:72px; line-height:1.5; box-sizing:border-box; }
+.settings-textarea:focus { border-color:var(--ink-3); background:var(--surface); }
+.settings-btn { appearance:none; border:0.5px solid var(--line); background:var(--surface-2); padding:8px 14px; border-radius:10px; font-family:var(--font-sans); font-size:12px; color:var(--ink); cursor:pointer; transition:background .13s; white-space:nowrap; }
+.settings-btn:hover { background:var(--line-soft); }
+.settings-btn.primary { background:var(--ink); color:var(--surface); border-color:var(--ink); }
+.settings-btn.primary:hover { opacity:.88; }
+.settings-btn:disabled { opacity:.4; cursor:not-allowed; }
+
+.typing-dots span { display:inline-block; animation:typingBlink 1.4s infinite; }
+.typing-dots span:nth-child(2) { animation-delay:0.2s; }
+.typing-dots span:nth-child(3) { animation-delay:0.4s; }
+@keyframes typingBlink { 0%,60%,100%{opacity:0.3;} 30%{opacity:1;} }
+
+.tune-in-gate { position:absolute; inset:0; z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; background:var(--surface); border-radius:inherit; }
+.tune-in-gate .ti-label { font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-3); }
+.tune-in-gate .ti-btn { appearance:none; border:0; background:var(--accent); color:var(--surface); font-family:var(--font-mono); font-size:10px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; padding:11px 26px; border-radius:999px; cursor:pointer; transition:opacity .15s; }
+.tune-in-gate .ti-btn:hover { opacity:.88; }
+.tune-in-gate .ti-btn:disabled { opacity:.5; cursor:not-allowed; }
+</style>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+<script>if (window.__electron__?.isElectron) document.documentElement.classList.add('electron');</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { useState, useEffect, useRef, useCallback } = React;
+
+const pad2 = (n) => String(n).padStart(2, '0');
+const fmtClock = (d) => `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+const fmtDuration = (s) => { const m = Math.floor(s / 60); const sec = Math.floor(s % 60); return `${pad2(m)}:${pad2(sec)}`; };
+const fmtDate = (d) => {
+  const days = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  return `${days[d.getDay()]} · ${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`;
+};
+
+const Icon = {
+  Play:  (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" {...p}><path d="M3 2l7 4-7 4z"/></svg>,
+  Pause: (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" {...p}><rect x="3" y="2" width="2.2" height="8" rx=".6"/><rect x="6.8" y="2" width="2.2" height="8" rx=".6"/></svg>,
+  Next:  (p) => <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" {...p}><path d="M3 3v8l6-4z"/><rect x="9.5" y="3" width="1.5" height="8" rx=".5"/></svg>,
+  Vol:   (p) => <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" {...p}><path d="M2.5 5.5v3H4l3 2.5V3L4 5.5H2.5z" fill="currentColor"/><path d="M9.5 5c.6.6.9 1.3.9 2s-.3 1.4-.9 2"/></svg>,
+  Expand: (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" {...p}><path d="M2 5V2h3M10 5V2H7M2 7v3h3M10 7v3H7"/></svg>,
+  Collapse: (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" {...p}><path d="M5 2v3H2M7 2v3h3M5 10V7H2M7 10V7h3"/></svg>,
+  Send:  (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" {...p}><path d="M2 6l8-4-3 9-2-4-3-1z"/></svg>,
+  Settings: (p) => <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" {...p}><circle cx="7" cy="7" r="2"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2M3 3l1.4 1.4M9.6 9.6L11 11M3 11l1.4-1.4M9.6 4.4L11 3"/></svg>,
+  Back:  (p) => <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" {...p}><path d="M8 2L4 6l4 4"/></svg>,
+};
+
+// ── SettingsPanel ─────────────────────────────────────────────────────────────
+function SettingsPanel({ open, onClose }) {
+  const [s, setS] = useState(null);
+  const [routinesDraft, setRoutinesDraft] = useState('');
+  const [moodRulesDraft, setMoodRulesDraft] = useState('');
+  const [tasteDraft, setTasteDraft] = useState('');
+  const [locationDraft, setLocationDraft] = useState('');
+  const [apiKeys, setApiKeys] = useState({});
+  const [apiKeyDrafts, setApiKeyDrafts] = useState({});
+  const [apiKeySaving, setApiKeySaving] = useState(false);
+  const [apiKeysOpen, setApiKeysOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    Promise.all([
+      fetch('/api/settings').then(r => r.ok ? r.json() : {}),
+      fetch('/api/settings/routines').then(r => r.ok ? r.json() : {}),
+      fetch('/api/settings/mood-rules').then(r => r.ok ? r.json() : {}),
+      fetch('/api/settings/taste').then(r => r.ok ? r.json() : {}),
+      fetch('/api/settings/env-keys').then(r => r.ok ? r.json() : {}),
+    ]).then(([settings, routines, moodRes, tasteRes, envKeysRes]) => {
+      setS(settings);
+      setRoutinesDraft(routines.content ?? '');
+      setMoodRulesDraft(moodRes.content ?? '');
+      setTasteDraft(tasteRes.content ?? '');
+      setLocationDraft(settings.location ?? '');
+      setApiKeys(envKeysRes);
+    });
+  }, [open]);
+
+  const save = (patch) => {
+    setS(prev => ({ ...prev, ...patch }));
+    const body = {};
+    if ('tts.voice'   in patch) body['tts.voice']   = patch['tts.voice'];
+    if ('mood.energy' in patch) body['mood.energy']  = patch['mood.energy'];
+    if ('chatSpeak'   in patch) body.chatSpeak       = patch.chatSpeak;
+    fetch('/api/settings', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body) });
+  };
+
+  const saveLocation = () => {
+    fetch('/api/settings', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ location: locationDraft }) });
+  };
+
+  const saveApiKeys = async () => {
+    const payload = { 'TTS_PROVIDER': apiKeyDrafts['TTS_PROVIDER'] ?? (apiKeys['TTS_PROVIDER'] || s?.ttsProvider || 'say') };
+    for (const key of ['ELEVENLABS_API_KEY','ELEVENLABS_VOICE_ID','OPENAI_API_KEY','OPENAI_TTS_MODEL','OPENAI_TTS_VOICE','FISH_AUDIO_API_KEY']) {
+      if (apiKeyDrafts[key]?.trim()) payload[key] = apiKeyDrafts[key].trim();
+    }
+    setApiKeySaving(true);
+    try {
+      await fetch('/api/settings/env-keys', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload) });
+      const fresh = await fetch('/api/settings/env-keys').then(r => r.json());
+      setApiKeys(fresh);
+      setApiKeyDrafts({});
+    } catch(e) { console.error(e); }
+    finally { setApiKeySaving(false); }
+  };
+
+  const VOICES = {
+    edge: ['zh-CN-XiaoxiaoNeural','zh-CN-YunxiNeural','zh-CN-YunjianNeural','zh-CN-XiaoyiNeural'],
+    openai: ['alloy','ash','coral','echo','fable','nova','onyx','sage','shimmer'],
+    elevenlabs: ['21m00Tcm4TlvDq8ikWAM','AZnzlk1XvdvUeBnXmlld','TxGEqnHWrfWFTfGW9XjX','pNInz6obpgDQGcFmaJgB','EXAVITQu4vr4xnSDxMaL'],
+    say: ['Tingting','Sinji','Meijia'],
+    fish: ['default'],
+  };
+  const ENERGY_OPTS = ['auto','calm','energetic','melancholic','uplifting','focused','raw'];
+
+  if (!s) return (
+    <div className={`settings-panel ${open?'open':''}`}>
+      <div className="settings-header">
+        <button className="settings-back" onClick={onClose}><Icon.Back/></button>
+        <span className="settings-title">Settings</span>
+      </div>
+      <div style={{ flex:1, display:'grid', placeItems:'center', color:'var(--ink-3)', fontSize:'12px' }}>加载中...</div>
+    </div>
+  );
+
+  const provider = s.ttsProvider ?? 'say';
+  const voiceOptions = VOICES[provider] ?? VOICES.say;
+  const currentVoice = s.voice || voiceOptions[0];
+
+  return (
+    <div className={`settings-panel ${open?'open':''}`}>
+      <div className="settings-header">
+        <button className="settings-back" onClick={onClose}><Icon.Back/></button>
+        <span className="settings-title">Settings</span>
+        <button onClick={() => setApiKeysOpen(!apiKeysOpen)} title="API 密钥"
+          style={{ appearance:'none', border:'0.5px solid var(--line)', background:'var(--surface-2)', color:'var(--ink-3)', borderRadius:8, padding:'4px 8px', cursor:'pointer', fontFamily:'var(--font-mono)', fontSize:'9px' }}>
+          API 密钥
+        </button>
+      </div>
+      <div className="settings-scroll">
+
+        {/* API 密钥 sub-panel */}
+        {apiKeysOpen && (
+          <div className="settings-section" style={{ background:'var(--surface-2)', margin:8, borderRadius:10 }}>
+            <div className="settings-section-label">API 密钥 & 凭据</div>
+            {[
+              ['FISH_AUDIO_API_KEY', 'Fish Audio API Key'],
+              ['ELEVENLABS_API_KEY', 'ElevenLabs API Key'],
+              ['ELEVENLABS_VOICE_ID', 'ElevenLabs Voice ID'],
+              ['OPENAI_API_KEY', 'OpenAI API Key'],
+              ['OPENAI_TTS_MODEL', 'OpenAI TTS Model'],
+              ['OPENAI_TTS_VOICE', 'OpenAI TTS Voice'],
+            ].map(([key, label]) => (
+              <div key={key} className="settings-row">
+                <div className="settings-row-label" style={{ fontSize:'11px' }}>{label}</div>
+                <input className="settings-input" type="password" style={{ width:140, textAlign:'left', fontSize:'10px' }}
+                  placeholder={apiKeys[key] || '••••'}
+                  value={apiKeyDrafts[key] ?? ''}
+                  onChange={e => setApiKeyDrafts(p => ({ ...p, [key]: e.target.value }))}/>
+              </div>
+            ))}
+            <div className="settings-row">
+              <div className="settings-row-label" style={{ fontSize:'11px' }}>TTS Provider</div>
+              <input className="settings-input" style={{ width:100 }}
+                placeholder={apiKeys['TTS_PROVIDER'] || 'say'}
+                value={apiKeyDrafts['TTS_PROVIDER'] ?? ''}
+                onChange={e => setApiKeyDrafts(p => ({ ...p, TTS_PROVIDER: e.target.value }))}/>
+            </div>
+            <button className="settings-btn primary" onClick={saveApiKeys} disabled={apiKeySaving} style={{ marginTop:6 }}>
+              {apiKeySaving ? '保存中...' : '保存密钥'}
+            </button>
+          </div>
+        )}
+
+        {/* TTS */}
+        <div className="settings-section">
+          <div className="settings-section-label">语音</div>
+          <div className="settings-row">
+            <div className="settings-row-label">引擎</div>
+            <div className="settings-pill">
+              {['edge','say','fish','elevenlabs','openai'].map(p => (
+                <button key={p} className={provider===p?'active':''}
+                  onClick={() => {
+                    setS(prev => ({ ...prev, ttsProvider: p }));
+                    fetch('/api/settings', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ 'tts.provider': p }) });
+                  }}>{p}</button>
+              ))}
+            </div>
+          </div>
+          <div className="settings-row">
+            <div className="settings-row-label">语音</div>
+            <select className="settings-select" value={currentVoice}
+              onChange={e => save({ 'tts.voice': e.target.value })}>
+              {voiceOptions.map(v => <option key={v} value={v}>{v}</option>)}
+            </select>
+          </div>
+          <div className="settings-row">
+            <div className="settings-row-label">对话播报</div>
+            <input type="checkbox" checked={s.chatSpeak !== false}
+              onChange={e => save({ chatSpeak: e.target.checked })}
+              style={{ accentColor:'var(--accent)', width:14, height:14 }}/>
+          </div>
+        </div>
+
+        {/* AI */}
+        <div className="settings-section">
+          <div className="settings-section-label">AI 模型</div>
+          <div className="settings-row">
+            <div className="settings-row-label">智能体</div>
+            <div className="settings-pill">
+              {(s.availableAgents ?? ['claude','codex']).map(a => (
+                <button key={a} className={s.agent===a?'active':''}
+                  onClick={() => {
+                    fetch('/api/settings/agent', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ agent: a }) });
+                    setS(prev => ({ ...prev, agent: a }));
+                  }}>{a}</button>
+              ))}
+            </div>
+          </div>
+          <div className="settings-row">
+            <div className="settings-row-label">情绪基调</div>
+            <div className="settings-pill">
+              {ENERGY_OPTS.map(e => (
+                <button key={e} className={(s.energy||'auto')===e?'active':''}
+                  onClick={() => save({ 'mood.energy': e })}>{e}</button>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Location */}
+        <div className="settings-section">
+          <div className="settings-section-label">位置</div>
+          <div className="settings-row">
+            <input className="settings-input full" placeholder="城市名称（如 北京、上海）"
+              value={locationDraft} onChange={e => setLocationDraft(e.target.value)}
+              onBlur={saveLocation}/>
+          </div>
+        </div>
+
+        {/* Taste */}
+        <div className="settings-section">
+          <div className="settings-section-label">音乐口味</div>
+          <div className="settings-row-sub" style={{ marginBottom:8 }}>
+            描述你的音乐偏好，保存至 <code style={{ fontFamily:'var(--font-mono)', fontSize:'9px' }}>taste.md</code>
+          </div>
+          <textarea className="settings-textarea" rows="6"
+            value={tasteDraft}
+            onChange={e => setTasteDraft(e.target.value)}
+            onBlur={() => fetch('/api/settings/taste', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ content: tasteDraft }) })}
+          />
+        </div>
+
+        {/* Routines */}
+        <div className="settings-section">
+          <div className="settings-section-label">每日作息</div>
+          <textarea className="settings-textarea" rows="4"
+            value={routinesDraft}
+            onChange={e => setRoutinesDraft(e.target.value)}
+            onBlur={() => fetch('/api/settings/routines', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ content: routinesDraft }) })}
+          />
+        </div>
+
+        {/* Mood Rules */}
+        <div className="settings-section">
+          <div className="settings-section-label">情绪规则</div>
+          <textarea className="settings-textarea" rows="4"
+            value={moodRulesDraft}
+            onChange={e => setMoodRulesDraft(e.target.value)}
+            onBlur={() => fetch('/api/settings/mood-rules', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ content: moodRulesDraft }) })}
+          />
+        </div>
+
+      </div>
+    </div>
+  );
+}
+
+// ── Main Widget ───────────────────────────────────────────────────────────────
+function Widget() {
+  const [theme, setTheme] = useState(() => localStorage.getItem('claudio-theme') || 'dark');
+  const [expanded, setExpanded] = useState(true);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [started, setStarted] = useState(false);
+  const [starting, setStarting] = useState(false);
+
+  // Clock
+  const [now, setNow] = useState(new Date());
+  useEffect(() => { const t = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(t); }, []);
+
+  // Audio
+  const audioRef = useRef(null);
+  const [playing, setPlaying] = useState(false);
+  const [currentTrack, setCurrentTrack] = useState(null);
+  const [position, setPosition] = useState(0);
+  const [duration, setDuration] = useState(0);
+
+  // Queue + Chat
+  const [queue, setQueue] = useState([]);
+  const [chatMsgs, setChatMsgs] = useState([]);
+  const [chatBusy, setChatBusy] = useState(false);
+  const [draft, setDraft] = useState('');
+  const [sessionCtx, setSessionCtx] = useState('');
+  const [trackFeedback, setTrackFeedback] = useState(null);
+
+  // DJ bar
+  const [djText, setDjText] = useState('');
+  const [djBusy, setDjBusy] = useState(false);
+  const [djAgent, setDjAgent] = useState('');
+
+  // Track change
+  const swapTrack = useCallback((t) => {
+    if (!t?.streamUrl) return;
+    setCurrentTrack(t);
+    setPosition(0);
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.src = t.streamUrl;
+    audio.play().catch(() => {});
+    setPlaying(true);
+  }, []);
+
+  // Feedback
+  const submitFeedback = useCallback((rating) => {
+    if (!currentTrack) return;
+    setTrackFeedback(prev => {
+      const next = prev === rating ? null : rating;
+      if (next) {
+        fetch('/api/feedback', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({
+            title: currentTrack.resolvedTitle ?? currentTrack.title,
+            artist: currentTrack.resolvedArtist ?? currentTrack.artist ?? '',
+            rating: next,
+          }),
+        }).catch(() => {});
+      }
+      return next;
+    });
+  }, [currentTrack]);
+
+  const skipNext = useCallback((isUserInitiated = false) => {
+    if (isUserInitiated && currentTrack) {
+      const t = currentTrack;
+      fetch('/api/feedback', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({
+          title: t.resolvedTitle ?? t.title,
+          artist: t.resolvedArtist ?? t.artist ?? '',
+          rating: 'skip',
+        }),
+      }).catch(() => {});
+    }
+    if (queue.length <= 1) return;
+    const next = queue[1];
+    setQueue(prev => prev.slice(1));
+    swapTrack(next);
+    fetch('/api/chat', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ message: 'next' }) });
+  }, [queue, swapTrack, currentTrack]);
+
+  // Audio events
+  useEffect(() => {
+    const a = audioRef.current;
+    if (!a) return;
+    const onPlay = () => setPlaying(true);
+    const onPause = () => setPlaying(false);
+    const onEnded = () => skipNext();
+    const onTime = () => setPosition(a.currentTime);
+    const onDur = () => setDuration(a.duration);
+    const onErr = () => console.warn('Audio error');
+    a.addEventListener('play', onPlay);
+    a.addEventListener('pause', onPause);
+    a.addEventListener('ended', onEnded);
+    a.addEventListener('timeupdate', onTime);
+    a.addEventListener('durationchange', onDur);
+    a.addEventListener('error', onErr);
+    return () => {
+      a.removeEventListener('play', onPlay);
+      a.removeEventListener('pause', onPause);
+      a.removeEventListener('ended', onEnded);
+      a.removeEventListener('timeupdate', onTime);
+      a.removeEventListener('durationchange', onDur);
+      a.removeEventListener('error', onErr);
+    };
+  }, [skipNext]);
+
+  // Reset feedback on track change
+  useEffect(() => { setTrackFeedback(null); }, [currentTrack?.title, currentTrack?.artist]);
+
+  // WS
+  useEffect(() => {
+    if (!started) return;
+    const proto = location.protocol === 'https:' ? 'wss' : 'ws';
+    const ws = new WebSocket(`${proto}://${location.host}/stream`);
+    ws.onmessage = (e) => {
+      try {
+        const msg = JSON.parse(e.data);
+        if (msg.type === 'dj-response') {
+          setDjBusy(false);
+          setChatBusy(false);
+          setDjText(msg.say || '');
+          setDjAgent(msg.agent || '');
+          if (msg.play?.length) setQueue(msg.play);
+          if (msg.say) setChatMsgs(prev => [...prev, { from:'dj', text:msg.say, time:new Date().toISOString() }]);
+          // TTS plays first, then music starts after
+          if (msg.ttsUrl && audioRef.current) {
+            const ttsAudio = new Audio(msg.ttsUrl);
+            const mainAudio = audioRef.current;
+            const origVol = mainAudio.volume;
+            let ttsDone = false;
+            const startMusic = () => {
+              if (ttsDone) return; ttsDone = true;
+              mainAudio.volume = origVol;
+              if (msg.firstTrack) swapTrack(msg.firstTrack);
+            };
+            // Safety timeout: if TTS doesn't finish within 60s, play music anyway
+            const safetyTimer = setTimeout(startMusic, 60_000);
+            mainAudio.volume = origVol * 0.15;
+            ttsAudio.play().then(() => {
+              ttsAudio.onended = () => { clearTimeout(safetyTimer); startMusic(); };
+              ttsAudio.onerror = () => { clearTimeout(safetyTimer); startMusic(); };
+            }).catch(() => {
+              // Autoplay blocked — go straight to music
+              clearTimeout(safetyTimer); startMusic();
+            });
+          } else if (msg.firstTrack) {
+            swapTrack(msg.firstTrack);
+          }
+        } else if (msg.type === 'session-context') {
+          setSessionCtx(msg.context || '');
+        } else if (msg.type === 'command') {
+          if (msg.action === 'next') skipNext();
+          else if (msg.action === 'pause') audioRef.current?.pause();
+          else if (msg.action === 'resume') audioRef.current?.play().catch(() => {});
+        }
+      } catch {}
+    };
+    ws.onclose = () => console.log('[WS] disconnected');
+    return () => ws.close();
+  }, [started, swapTrack, skipNext]);
+
+  // Toggle play/pause
+  const togglePlay = () => {
+    const a = audioRef.current; if (!a) return;
+    if (playing) a.pause(); else a.play().catch(() => {});
+  };
+
+  // Start session
+  const startRadio = async () => {
+    setStarting(true);
+    try {
+      await fetch('/api/settings/session/start', { method:'POST' });
+      setStarted(true);
+    } catch(e) { console.error(e); }
+    finally { setStarting(false); }
+  };
+
+  // Send chat
+  const sendChat = async (text) => {
+    if (!text || chatBusy) return;
+    setChatMsgs(prev => [...prev, { from:'user', text, time:new Date().toISOString() }]);
+    setChatBusy(true);
+    setDjBusy(true);
+    try {
+      await fetch('/api/chat', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ message: text }),
+      });
+      setChatBusy(false);
+    } catch(e) { console.error(e); setChatBusy(false); setDjBusy(false); }
+  };
+
+  const submit = (e) => { e.preventDefault(); const t = draft.trim(); if (!t) return; setDraft(''); sendChat(t); };
+
+  // Theme toggle
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    localStorage.setItem('claudio-theme', next);
+  };
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+  }, [theme]);
+
+  // Tune-in gate
+  if (!started) {
+    return (
+      <div className={`widget ${expanded?'expanded':'mini'}`}>
+        <div className="titlebar">
+          <div className="tl-dots"><span className="tl-dot r"/><span className="tl-dot y"/><span className="tl-dot g"/></div>
+          <span className="title-name">Claudio</span>
+          <div className="title-right">
+            <div className="theme-pill">
+              <button className={theme==='dark'?'active':''} onClick={toggleTheme}>暗</button>
+              <button className={theme==='light'?'active':''} onClick={toggleTheme}>亮</button>
+            </div>
+          </div>
+        </div>
+        <div className="tune-in-gate">
+          <div className="ti-label">Your AI DJ is ready</div>
+          <button className="ti-btn" onClick={startRadio} disabled={starting}>
+            {starting ? 'Tuning in...' : 'Tune in'}
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className={`widget ${expanded?'expanded':'mini'} ${playing?'':'paused'}`}>
+      <div className="titlebar">
+        <div className="tl-dots"><span className="tl-dot r"/><span className="tl-dot y"/><span className="tl-dot g"/></div>
+        <span className="title-name">Claudio</span>
+        <div className="title-right">
+          <div className="theme-pill">
+            <button className={theme==='dark'?'active':''} onClick={toggleTheme}>dark</button>
+            <button className={theme==='light'?'active':''} onClick={toggleTheme}>light</button>
+          </div>
+          <button className="size-toggle" onClick={() => setSettingsOpen(true)} title="设置"><Icon.Settings/></button>
+          <button className="size-toggle widget-size-btn" onClick={() => setExpanded(!expanded)}>
+            {expanded ? <Icon.Collapse/> : <Icon.Expand/>}
+          </button>
+        </div>
+      </div>
+
+      {/* Hero / Clock */}
+      <div className="hero">
+        <div className="hero-status">
+          <span><span className="dot"/>On air</span>
+          <span>{djAgent}</span>
+        </div>
+        <div className="clock">
+          {fmtClock(now)}<span className="sep">:</span><span className="sec">{pad2(now.getSeconds())}</span>
+        </div>
+        <div className="clock-sub">
+          <span className="date">{fmtDate(now)}</span>
+          {sessionCtx ? <span className="ctx-text" style={{fontStyle:'italic',fontSize:'11px',maxWidth:'60%',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{sessionCtx}</span> : null}
+        </div>
+      </div>
+
+      {/* Player */}
+      <div className="player">
+        <audio ref={audioRef} preload="auto" playsInline/>
+        <div className="player-top">
+          <div className="equalizer"><i/><i/><i/><i/></div>
+          <div className="track-info">
+            <div className="track-title">{currentTrack?.resolvedTitle || currentTrack?.title || 'Claudio Radio'}</div>
+            <div className="track-artist">{currentTrack?.resolvedArtist || currentTrack?.artist || 'AI-powered music'}</div>
+            {currentTrack && <div className="track-state">{playing ? 'NOW PLAYING' : 'PAUSED'}</div>}
+          </div>
+          <div className="transport">
+            <button className="tr-btn play" onClick={togglePlay}>
+              {playing ? <Icon.Pause/> : <Icon.Play/>}
+            </button>
+          </div>
+          {currentTrack && (
+            <div className="track-feedback">
+              <button className={`fb-btn${trackFeedback==='like'?' liked':''}`}
+                onClick={() => submitFeedback('like')} title="喜欢">
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"><path d="M4 6V2.5A1.5 1.5 0 015.5 1h.3c.6 0 1.1.5 1.1 1.1V5l1.5-1.5c.3-.3.7-.5 1.1-.5h.8c.8 0 1.4.8 1.1 1.5L10 8.5V12H4L2 9V6h2z"/></svg>
+              </button>
+              <button className={`fb-btn${trackFeedback==='dislike'?' disliked':''}`}
+                onClick={() => submitFeedback('dislike')} title="不喜欢">
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round"><path d="M10 8v3.5A1.5 1.5 0 018.5 13h-.3c-.6 0-1.1-.5-1.1-1.1V9L5.6 10.5c-.3.3-.7.5-1.1.5h-.8c-.8 0-1.4-.8-1.1-1.5L4 5.5V2h6l2 3v3H10z"/></svg>
+              </button>
+            </div>
+          )}
+        </div>
+        <div className="progress" onClick={e => {
+          const a = audioRef.current; if (!a || !a.duration) return;
+          const rect = e.currentTarget.getBoundingClientRect();
+          a.currentTime = ((e.clientX - rect.left) / rect.width) * a.duration;
+        }}>
+          <i style={{ width: duration ? `${(position/duration)*100}%` : '0%' }}/>
+        </div>
+        <div className="progress-times">
+          <span>{fmtDuration(position)}</span>
+          <span>{fmtDuration(duration)}</span>
+        </div>
+      </div>
+
+      {/* DJ bar */}
+      <div className="dj-bar">
+        <div className={`dj-dot ${djBusy ? '' : 'idle'}`}/>
+        <span className="dj-text">{djBusy ? 'Thinking...' : (djText || 'Ready — send a message or wait for the next session')}</span>
+        <span className="dj-agent">{djAgent}</span>
+      </div>
+
+      {/* Tabs: Queue + Chat */}
+      <div className="tab-panel">
+        <TabbedView queue={queue} currentTrack={currentTrack} chatMsgs={chatMsgs} chatBusy={chatBusy}
+          draft={draft} setDraft={setDraft} submit={submit} skipNext={skipNext} sessionCtx={sessionCtx}/>
+      </div>
+
+      {/* Footer */}
+      <div className="footer">
+        <span>{queue.length} 首</span>
+        <button className="settings-btn" style={{ fontSize:'9px', padding:'3px 8px' }} onClick={() => setSettingsOpen(true)}>
+          Settings
+        </button>
+      </div>
+
+      {/* Settings */}
+      <SettingsPanel open={settingsOpen} onClose={() => setSettingsOpen(false)}/>
+    </div>
+  );
+}
+
+// ── Tabbed View (Queue + Chat) ────────────────────────────────────────────────
+function TabbedView({ queue, currentTrack, chatMsgs, chatBusy, draft, setDraft, submit, skipNext, sessionCtx }) {
+  const [tab, setTab] = useState('queue');
+  const scrollRef = useRef(null);
+
+  useEffect(() => { if (scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight; }, [chatMsgs, chatBusy]);
+
+  return (
+    <>
+      <div className="tab-bar">
+        <button className={`tab-btn ${tab==='queue'?'active':''}`} onClick={() => setTab('queue')}>
+          Queue <span className="count">{queue.length}</span>
+        </button>
+        <button className={`tab-btn ${tab==='chat'?'active':''}`} onClick={() => setTab('chat')}>
+          Chat <span className="count">{chatMsgs.length}</span>
+        </button>
+      </div>
+      <div className="tab-body">
+        {tab === 'queue' && (
+          <div className="queue">
+            <div className="queue-list">
+              {queue.map((t, i) => (
+                <div key={i} className={`queue-row ${t===currentTrack?'now':''}`}>
+                  <span className="q-idx">{i+1}</span>
+                  <div className="q-main">
+                    <span className="q-title">{t.resolvedTitle || t.title || '?'}</span>
+                    <span className="q-artist">{t.resolvedArtist || t.artist || 'unknown'}</span>
+                  </div>
+                  <span className="q-dur">{t.duration ? fmtDuration(t.duration) : ''}</span>
+                </div>
+              ))}
+              {queue.length === 0 && (
+                <div style={{ padding:24, textAlign:'center', color:'var(--ink-3)', fontSize:12 }}>Queue is empty — ask the DJ for music</div>
+              )}
+            </div>
+          </div>
+        )}
+        {tab === 'chat' && (
+          <div className="chat">
+            {sessionCtx && (
+              <div className="session-ctx-bar">
+                <span className="ctx-label">Session</span>
+                <span className="ctx-text">{sessionCtx}</span>
+              </div>
+            )}
+            <div className="chat-scroll" ref={scrollRef}>
+              {chatMsgs.length === 0 && (
+                <div style={{ color:'var(--ink-3)', fontSize:12, fontStyle:'italic', padding:'4px 0' }}>
+                  Start a conversation with your DJ
+                </div>
+              )}
+              {chatMsgs.map((m, i) => (
+                <div key={i} className={`msg ${m.from==='user'?'user':'dj'}`}>
+                  {m.from !== 'user' && <div className="avatar">C</div>}
+                  <div className="bubble">{m.text}</div>
+                  {m.from === 'user' && <div className="avatar" style={{ background:'var(--ink-2)' }}>U</div>}
+                </div>
+              ))}
+              {chatBusy && (
+                <div className="msg dj">
+                  <div className="avatar">C</div>
+                  <div className="bubble" style={{ opacity:.7 }}>
+                    <span className="typing-dots">thinking<span>.</span><span>.</span><span>.</span></span>
+                  </div>
+                </div>
+              )}
+            </div>
+            <form className="chat-input-row" onSubmit={submit}>
+              <input type="text" placeholder="Ask for music..." value={draft}
+                onChange={e => setDraft(e.target.value)} disabled={chatBusy}/>
+              <button type="submit" className="send-btn" disabled={!draft.trim()||chatBusy}><Icon.Send/></button>
+            </form>
+          </div>
+        )}
+      </div>
+    </>
+  );
+}
+
+// ── Mount ─────────────────────────────────────────────────────────────────────
+ReactDOM.createRoot(document.getElementById('root')).render(<Widget/>);
+</script>
+</body>
+</html>

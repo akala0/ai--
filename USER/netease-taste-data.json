@@ -1,0 +1,506 @@
+{
+  "extractedAt": "2026-06-21T17:42:22.568Z",
+  "targetUid": 294576126,
+  "targetName": "情绪肇事逃逸",
+  "totalLibrarySize": 8378,
+  "playlistCount": 38,
+  "sampledTracks": 1409,
+  "topArtists": [
+    {
+      "name": "英语听力",
+      "count": 120
+    },
+    {
+      "name": "伍佰 & China Blue",
+      "count": 43
+    },
+    {
+      "name": "张国荣",
+      "count": 41
+    },
+    {
+      "name": "群星",
+      "count": 36
+    },
+    {
+      "name": "陈奕迅",
+      "count": 22
+    },
+    {
+      "name": "骆玉笙",
+      "count": 16
+    },
+    {
+      "name": "BIGBANG",
+      "count": 15
+    },
+    {
+      "name": "Hotel Books",
+      "count": 10
+    },
+    {
+      "name": "Rook1e",
+      "count": 8
+    },
+    {
+      "name": "Eminem",
+      "count": 7
+    },
+    {
+      "name": "別野加奈",
+      "count": 6
+    },
+    {
+      "name": "rosy",
+      "count": 6
+    },
+    {
+      "name": "Elijah Who",
+      "count": 6
+    },
+    {
+      "name": "Xavier Cugat",
+      "count": 6
+    },
+    {
+      "name": "伍佰",
+      "count": 6
+    },
+    {
+      "name": "Samuel L. Jackson",
+      "count": 6
+    },
+    {
+      "name": "Quadro Nuevo",
+      "count": 5
+    },
+    {
+      "name": "陈光荣",
+      "count": 5
+    },
+    {
+      "name": "Cat naps",
+      "count": 5
+    },
+    {
+      "name": "Various Artists",
+      "count": 5
+    },
+    {
+      "name": "瑞鸣音乐",
+      "count": 5
+    },
+    {
+      "name": "Mark Bradshaw",
+      "count": 5
+    },
+    {
+      "name": "Michael Hoppé",
+      "count": 5
+    },
+    {
+      "name": "Benedict Cumberbatch",
+      "count": 5
+    },
+    {
+      "name": "Drake",
+      "count": 4
+    },
+    {
+      "name": "莫文蔚",
+      "count": 4
+    },
+    {
+      "name": "三册柏",
+      "count": 4
+    },
+    {
+      "name": "SheldonLeeee",
+      "count": 4
+    },
+    {
+      "name": "Tomppabeats",
+      "count": 4
+    },
+    {
+      "name": "Ólafur Arnalds",
+      "count": 4
+    },
+    {
+      "name": "嘿！！！",
+      "count": 4
+    },
+    {
+      "name": "Armand Tanzarian",
+      "count": 4
+    },
+    {
+      "name": "郭顶",
+      "count": 3
+    },
+    {
+      "name": "Godspeed You! Black Emperor",
+      "count": 3
+    },
+    {
+      "name": "Travis Scott",
+      "count": 3
+    },
+    {
+      "name": "告五人",
+      "count": 3
+    },
+    {
+      "name": "黄小琥",
+      "count": 3
+    },
+    {
+      "name": "AWOLNATION",
+      "count": 3
+    },
+    {
+      "name": "李荣浩",
+      "count": 3
+    },
+    {
+      "name": "张学友",
+      "count": 3
+    },
+    {
+      "name": "蛋堡",
+      "count": 3
+    },
+    {
+      "name": "2Pac",
+      "count": 3
+    },
+    {
+      "name": "A$AP Rocky",
+      "count": 3
+    },
+    {
+      "name": "JAY-Z",
+      "count": 3
+    },
+    {
+      "name": "惘闻",
+      "count": 3
+    },
+    {
+      "name": "Seatbelts",
+      "count": 3
+    },
+    {
+      "name": "Caleb Belkin",
+      "count": 3
+    },
+    {
+      "name": "CIKI",
+      "count": 3
+    },
+    {
+      "name": "杨乃文",
+      "count": 3
+    },
+    {
+      "name": "康士坦的变化球",
+      "count": 3
+    }
+  ],
+  "genreProfile": [
+    {
+      "genre": "Western Pop/R&B",
+      "trackCount": 1200
+    },
+    {
+      "genre": "Western Hip-Hop/Rap",
+      "trackCount": 951
+    },
+    {
+      "genre": "Post-Rock/Emo",
+      "trackCount": 704
+    },
+    {
+      "genre": "Instrumental/Electronic",
+      "trackCount": 440
+    },
+    {
+      "genre": "Cantopop",
+      "trackCount": 377
+    },
+    {
+      "genre": "Chinese Hip-Hop/Rap",
+      "trackCount": 376
+    },
+    {
+      "genre": "Jazz/Standards",
+      "trackCount": 357
+    },
+    {
+      "genre": "J-Pop",
+      "trackCount": 312
+    },
+    {
+      "genre": "Electronic/EDM",
+      "trackCount": 189
+    },
+    {
+      "genre": "Neo-Classical/Ambient",
+      "trackCount": 154
+    },
+    {
+      "genre": "Chinese Opera (昆曲)",
+      "trackCount": 142
+    },
+    {
+      "genre": "Cantopop Classics (张国荣)",
+      "trackCount": 137
+    },
+    {
+      "genre": "Taiwanese Rock (伍佰)",
+      "trackCount": 59
+    },
+    {
+      "genre": "Spoken Word/Poetry",
+      "trackCount": 57
+    },
+    {
+      "genre": "K-Pop",
+      "trackCount": 38
+    },
+    {
+      "genre": "Chinese Opera (京剧)",
+      "trackCount": 27
+    }
+  ],
+  "playlists": [
+    {
+      "id": 423185387,
+      "name": "情绪肇事逃逸喜欢的音乐",
+      "trackCount": 164,
+      "description": ""
+    },
+    {
+      "id": 9087790953,
+      "name": "@情绪肇事逃逸的十年精选辑",
+      "trackCount": 20,
+      "description": ""
+    },
+    {
+      "id": 8233287705,
+      "name": "我是选项E",
+      "trackCount": 7,
+      "description": ""
+    },
+    {
+      "id": 2631480414,
+      "name": "我是Plan B",
+      "trackCount": 10,
+      "description": ""
+    },
+    {
+      "id": 948534633,
+      "name": "粤语",
+      "trackCount": 377,
+      "description": ""
+    },
+    {
+      "id": 549850599,
+      "name": "华语rap",
+      "trackCount": 376,
+      "description": ""
+    },
+    {
+      "id": 432966954,
+      "name": "欧美流行",
+      "trackCount": 1200,
+      "description": "欧美"
+    },
+    {
+      "id": 430978966,
+      "name": "rap",
+      "trackCount": 951,
+      "description": "不仅仅是匪帮，是一切狂野\nRespect"
+    },
+    {
+      "id": 442639671,
+      "name": "是暴雨，是雪崩",
+      "trackCount": 704,
+      "description": "日子不知所谓，\n虽万人吾往矣"
+    },
+    {
+      "id": 697976760,
+      "name": "是沉默寡言的小朋友",
+      "trackCount": 357,
+      "description": "辐射 咖啡店 红酒 雪茄 一头大波浪 烟嗓"
+    },
+    {
+      "id": 2014875162,
+      "name": "是被海浪冲在沙滩上的八爪鱼",
+      "trackCount": 38,
+      "description": ""
+    },
+    {
+      "id": 948568383,
+      "name": "是用掉的萃取，破损的秒表Z",
+      "trackCount": 833,
+      "description": ""
+    },
+    {
+      "id": 2043881950,
+      "name": "♡",
+      "trackCount": 208,
+      "description": ""
+    },
+    {
+      "id": 494502924,
+      "name": "是过期的牛奶，腐烂的橘子",
+      "trackCount": 189,
+      "description": "人声电音和纯声电音的极致享受"
+    },
+    {
+      "id": 697872474,
+      "name": "是墙角落灰的布偶熊",
+      "trackCount": 26,
+      "description": "我不能保证你们每个人都能活下来，但世界需要你们。"
+    },
+    {
+      "id": 697826952,
+      "name": "是来不及告别的站台票",
+      "trackCount": 154,
+      "description": "古典和轻音乐 睡前好好想想人生"
+    },
+    {
+      "id": 782258461,
+      "name": "日语",
+      "trackCount": 312,
+      "description": ""
+    },
+    {
+      "id": 697874000,
+      "name": "器乐电子",
+      "trackCount": 440,
+      "description": "迷幻系 民族风 器乐演奏 浪漫主义 中土风 反正各种风格都有啦"
+    },
+    {
+      "id": 7867131037,
+      "name": "情绪肇事逃逸的2022年度歌单",
+      "trackCount": 10,
+      "description": ""
+    },
+    {
+      "id": 7175175923,
+      "name": "情绪肇事逃逸的2021年度歌单",
+      "trackCount": 10,
+      "description": ""
+    },
+    {
+      "id": 5410665562,
+      "name": "情绪肇事逃逸的2020年度歌单",
+      "trackCount": 10,
+      "description": ""
+    },
+    {
+      "id": 3144547584,
+      "name": "Equivalency的2019年度歌单",
+      "trackCount": 9,
+      "description": ""
+    },
+    {
+      "id": 2176381194,
+      "name": "京剧",
+      "trackCount": 27,
+      "description": ""
+    },
+    {
+      "id": 2176386615,
+      "name": "昆曲",
+      "trackCount": 142,
+      "description": ""
+    },
+    {
+      "id": 697801974,
+      "name": "眉目如画",
+      "trackCount": 137,
+      "description": "一笑万古春 一啼万古愁"
+    },
+    {
+      "id": 980639371,
+      "name": "死亡诗社",
+      "trackCount": 57,
+      "description": ""
+    },
+    {
+      "id": 438085590,
+      "name": "条子问我什么歌",
+      "trackCount": 77,
+      "description": "GTA SA"
+    },
+    {
+      "id": 7383618953,
+      "name": "伍佰&China Blue精选集",
+      "trackCount": 59,
+      "description": "算了忘了过了去了不想要的那昨天。"
+    },
+    {
+      "id": 14041051338,
+      "name": "PZZHB",
+      "trackCount": 20,
+      "description": ""
+    },
+    {
+      "id": 2531923303,
+      "name": "Purple Dragons (VIP)蹦迪垃圾",
+      "trackCount": 90,
+      "description": "持续更新，建议随机播放。(友情评论)"
+    },
+    {
+      "id": 3149003,
+      "name": "京韵大鼓-骆玉笙",
+      "trackCount": 14,
+      "description": ""
+    },
+    {
+      "id": 70189750,
+      "name": "VOA慢速英语听力合集",
+      "trackCount": 190,
+      "description": "VOA慢速英语听力合集，英语听力练习。"
+    },
+    {
+      "id": 2160166458,
+      "name": "电影经典台词对白，英语口语练习。",
+      "trackCount": 85,
+      "description": ""
+    },
+    {
+      "id": 64725581,
+      "name": "BBC纪录片泛听",
+      "trackCount": 454,
+      "description": "1.封面是抖森但歌单里面没有他念的\n2.南太平洋系列旁白是本尼\n3.我选封面只管好看不管内容"
+    },
+    {
+      "id": 555825339,
+      "name": "『BBC纪录片』英国史",
+      "trackCount": 179,
+      "description": "A History of Britain(英国史)是BBC于2010年出品的15集纪录片，从巨石文化的新石器时代开始讲述英国历史进程。对于不熟悉英国历史的人、时间线混乱的人来说，是一部非常合适的零基础历史纪录片；对于英语专业人来说，是一部极具学习价值的文字宝典。语言优美而精准，值得欣赏与借鉴。"
+    },
+    {
+      "id": 2068079160,
+      "name": "优雅英式英语朗读",
+      "trackCount": 46,
+      "description": "photo by .一期一会\n\nLake lsle of innisfree\n\nI will arise and go now, and go to Innisfree\n\n我将要动身去茵梦湖\n\nAnd a small cabin build there, of clay and wattles made\n\n在那里建座小屋 用粘土和树篱\n\nNine bean rows will I have there, a hive for the honeybee\n\n种上九亩豆子 养一窝蜜蜂\n\nAnd live alone in the bee-loud glade\n\n在林中独居 听蜂儿大声嗡嗡\n\nAnd I shall have some peace there, for peace comes dropping slow\n\n我将在那里享受宁静 宁静会慢慢降临\n\nDropping from the veils of the morning to where the cricket sings\n\n降自晨曦的朦胧 降自蟋蟀的歌吟\n\nThere midnight's all a-glimmer, and noon a purple glow\n\n半夜里微光幽幽 中午时紫光熠熠\n\nAnd evening full of the linnet's wings\n\n黄昏时刻红雀的羽翼四处拍打\n\nI will arise and go now, for always night and day\n\n我现在就要动身 因为日日夜夜总听见\n\nI hear the water lapping with low sounds by the shore\n\n那里的湖水轻轻拍打着湖岸\n\nWhile I stand on the roadway, or on the pavements gray\n\n每当我伫立在路旁 或在灰色的人行道上\n\nI hear it in the deep heart's core\n\n那声音总是在我的心灵深处震响……\n\n单曲《Lake Isle of Innisfree》"
+    },
+    {
+      "id": 394173309,
+      "name": "念念有词丨国产独立音乐念白精选",
+      "trackCount": 227,
+      "description": "本歌单精选国内主要以念白为主的音乐作品。\n\n·\n\n·\n\n·\n\n他的缄默\n是霓虹灯下\n一场浪漫的窒息\n\n一支烟的功夫\n黄昏就要来了\n\n不要强迫他说话\n尤其是在多年的浮躁炽烈后\n他的独白\n是丰沛的雨季\n\n绝口不提\n他透支了全部沉默\n对你说雨季就要来了"
+    },
+    {
+      "id": 865079426,
+      "name": "Old School beat自用",
+      "trackCount": 169,
+      "description": ""
+    }
+  ]
+}

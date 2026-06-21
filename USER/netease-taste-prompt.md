@@ -1,0 +1,1630 @@
+You are analyzing the Netease Cloud Music profile of user "情绪肇事逃逸".
+
+## Playlist Overview
+- **情绪肇事逃逸喜欢的音乐** (164 tracks)
+- **@情绪肇事逃逸的十年精选辑** (20 tracks)
+- **我是选项E** (7 tracks)
+- **我是Plan B** (10 tracks)
+- **粤语** (377 tracks)
+- **华语rap** (376 tracks)
+- **欧美流行** (1200 tracks)
+- **rap** (951 tracks)
+- **是暴雨，是雪崩** (704 tracks)
+- **是沉默寡言的小朋友** (357 tracks)
+- **是被海浪冲在沙滩上的八爪鱼** (38 tracks)
+- **是用掉的萃取，破损的秒表Z** (833 tracks)
+- **♡** (208 tracks)
+- **是过期的牛奶，腐烂的橘子** (189 tracks)
+- **是墙角落灰的布偶熊** (26 tracks)
+- **是来不及告别的站台票** (154 tracks)
+- **日语** (312 tracks)
+- **器乐电子** (440 tracks)
+- **情绪肇事逃逸的2022年度歌单** (10 tracks)
+- **情绪肇事逃逸的2021年度歌单** (10 tracks)
+- **情绪肇事逃逸的2020年度歌单** (10 tracks)
+- **Equivalency的2019年度歌单** (9 tracks)
+- **京剧** (27 tracks)
+- **昆曲** (142 tracks)
+- **眉目如画** (137 tracks)
+- **死亡诗社** (57 tracks)
+- **条子问我什么歌** (77 tracks)
+- **伍佰&China Blue精选集** (59 tracks)
+- **PZZHB** (20 tracks)
+- **Purple Dragons (VIP)蹦迪垃圾** (90 tracks)
+- **京韵大鼓-骆玉笙** (14 tracks)
+- **VOA慢速英语听力合集** (190 tracks)
+- **电影经典台词对白，英语口语练习。** (85 tracks)
+- **BBC纪录片泛听** (454 tracks)
+- **『BBC纪录片』英国史** (179 tracks)
+- **优雅英式英语朗读** (46 tracks)
+- **念念有词丨国产独立音乐念白精选** (227 tracks)
+- **Old School beat自用** (169 tracks)
+
+## Genre Distribution (inferred from playlist names)
+- Western Pop/R&B: ~1200 tracks (from "欧美流行")
+- Western Hip-Hop/Rap: ~951 tracks (from "rap")
+- Post-Rock/Emo: ~704 tracks (from "是暴雨，是雪崩")
+- Instrumental/Electronic: ~440 tracks (from "器乐电子")
+- Cantopop: ~377 tracks (from "粤语")
+- Chinese Hip-Hop/Rap: ~376 tracks (from "华语rap")
+- Jazz/Standards: ~357 tracks (from "是沉默寡言的小朋友")
+- J-Pop: ~312 tracks (from "日语")
+- Electronic/EDM: ~189 tracks (from "是过期的牛奶，腐烂的橘子")
+- Neo-Classical/Ambient: ~154 tracks (from "是来不及告别的站台票")
+- Chinese Opera (昆曲): ~142 tracks (from "昆曲")
+- Cantopop Classics (张国荣): ~137 tracks (from "眉目如画")
+- Taiwanese Rock (伍佰): ~59 tracks (from "伍佰&China Blue精选集")
+- Spoken Word/Poetry: ~57 tracks (from "死亡诗社")
+- K-Pop: ~38 tracks (from "是被海浪冲在沙滩上的八爪鱼")
+- Chinese Opera (京剧): ~27 tracks (from "京剧")
+
+## Top Artists (by total track count across all playlists)
+- 英语听力 (120 tracks)
+- 伍佰 & China Blue (43 tracks)
+- 张国荣 (41 tracks)
+- 群星 (36 tracks)
+- 陈奕迅 (22 tracks)
+- 骆玉笙 (16 tracks)
+- BIGBANG (15 tracks)
+- Hotel Books (10 tracks)
+- Rook1e (8 tracks)
+- Eminem (7 tracks)
+- 別野加奈 (6 tracks)
+- rosy (6 tracks)
+- Elijah Who (6 tracks)
+- Xavier Cugat (6 tracks)
+- 伍佰 (6 tracks)
+- Samuel L. Jackson (6 tracks)
+- Quadro Nuevo (5 tracks)
+- 陈光荣 (5 tracks)
+- Cat naps (5 tracks)
+- Various Artists (5 tracks)
+- 瑞鸣音乐 (5 tracks)
+- Mark Bradshaw (5 tracks)
+- Michael Hoppé (5 tracks)
+- Benedict Cumberbatch (5 tracks)
+- Drake (4 tracks)
+- 莫文蔚 (4 tracks)
+- 三册柏 (4 tracks)
+- SheldonLeeee (4 tracks)
+- Tomppabeats (4 tracks)
+- Ólafur Arnalds (4 tracks)
+- 嘿！！！ (4 tracks)
+- Armand Tanzarian (4 tracks)
+- 郭顶 (3 tracks)
+- Godspeed You! Black Emperor (3 tracks)
+- Travis Scott (3 tracks)
+- 告五人 (3 tracks)
+- 黄小琥 (3 tracks)
+- AWOLNATION (3 tracks)
+- 李荣浩 (3 tracks)
+- 张学友 (3 tracks)
+- 蛋堡 (3 tracks)
+- 2Pac (3 tracks)
+- A$AP Rocky (3 tracks)
+- JAY-Z (3 tracks)
+- 惘闻 (3 tracks)
+- Seatbelts (3 tracks)
+- Caleb Belkin (3 tracks)
+- CIKI (3 tracks)
+- 杨乃文 (3 tracks)
+- 康士坦的变化球 (3 tracks)
+
+## Sample Tracks from Key Playlists
+### 情绪肇事逃逸喜欢的音乐 (423185387)
+- "我不好爱" // 陈奕迅
+- "保留" // 郭顶
+- "Lullaby" // Jaydon, Paradise
+- "Blaise Bailey Finnegan III" // Godspeed You! Black Emperor
+- "挪威的森林" // 伍佰 & China Blue
+- "Pray 4 Love" // Travis Scott, The Weeknd
+- "Stayin Me" // Big Roshi
+- "温蒂公主的侍卫" // 告五人
+- "爱人已失踪" // 壹环的复兴
+- "PG家长指引(Live)" // 陈奕迅
+- "鱼和熊掌" // Schoolgirl byebye
+- "We Choose To Go To The Moon" // There's a Light
+- "HOLD MA HAND" // SIMBA辛巴, Vico, 派克特（PACT）, KEY.L刘聪
+- "Don't Text Him" // 树莉莉 Serrini
+- "Leaving the Plains" // *shels
+- "Finale(tango apasionado)" // 钟定一
+- "Per il mio amore" // Quadro Nuevo
+- "The Message" // Grandmaster Flash & the Furious Five
+- "Lose Yourself" // Eminem
+- "粤语残片 (2007 Live)" // 陈奕迅
+- "当爱已成往事" // 张国荣
+- "三角志" // 卢巧音
+- "于心有愧" // 陈奕迅
+- "Gloves 2 Ali" // 陈光荣
+- "Only One" // Kanye West, Paul McCartney
+- "Jack Rabbit Slim's Twist Contest / You Never Can Tell" // Jerome Patrick Hoban, Uma Thurman, Chuck Berry
+- "Intro" // The xx
+- "i want to love you but i can't" // Rook1e
+- "Wasted Days" // Phoenix And The Turtle
+- "mother****er=redeemer" // Godspeed You! Black Emperor
+- "Bird of Sorrow" // Glen Hansard
+- "カノジョ" // THE MUSMUS
+- "Don't Mind Me" // Walking On Cars
+- "D**k IN A Pussy" // KOHH
+- "Raise Hell" // DOROTHY
+- "Beautiful" // Eminem
+- "Pascal's Law" // Pg.lost
+- "海阔天空" // Beyond
+- "Fire" // Gavin DeGraw
+- "够钟" // 周柏豪
+
+### @情绪肇事逃逸的十年精选辑 (9087790953)
+- "Dead Eyes" // Psaxxx
+- "暴雨" // 伍佰 & China Blue
+- "没那么简单" // 黄小琥
+- "钢铁男子" // 伍佰 & China Blue
+- "我的天" // 张敬轩
+- "Dancing in My Room" // 347aidan
+- "绝对空虚" // 蔡枫华
+- "Precipice" // 蛇, Sam69
+- "Sail" // AWOLNATION
+- "魂断记" // 卧轨的火车（Railway Suicide Train)
+- "水星记" // 郭顶
+- "戒烟" // 李荣浩
+- "南方姑娘" // 赵雷
+- "NMSL 2018 Cypher[New ****]" // 小爱, 姜有政, 艾福希, PrickyC, 4pod, 饶人, C1t, FOLONG, SEVEN7
+- "Oysters" // Meshell Ndegeocello
+- "李香兰" // 周星驰
+- "异地恋" // 陈柯右
+- "The Story" // Norah Jones
+- "七友" // 梁汉文
+- "深夜港湾" // 关淑怡
+
+### 我是选项E (8233287705)
+- "Je te laisserai des mots" // Patrick Watson
+- "ブルーグレーの鱗" // 別野加奈
+- "is this a goodbye." // .Uzu, 別野加奈
+- "unomi" // 別野加奈
+- "氷の船" // 別野加奈
+- "memory on ice" // 別野加奈
+- "キネマ" // 別野加奈
+
+### 我是Plan B (2631480414)
+- "With Love" // Hotel Books
+- "Violent Smile" // Hotel Books
+- "Celebration" // Hotel Books
+- "Fears We Create (Ft. Chase Huglin)" // Hotel Books, Chase Huglin
+- "I Knew Better, But Did Nothing" // Hotel Books
+- "Take Very Little (Ft. Chris Bernstorf)" // Chris Bernstorf, Hotel Books
+- "Where I Am" // Hotel Books
+- "I'm Almost Happy Here" // Hotel Books
+- "From Porterville" // Hotel Books
+- "Van Nuys" // Hotel Books
+
+### 粤语 (948534633)
+- "绝" // 傅佩嘉
+- "冤气" // 陈奕迅
+- "蓝雨" // 张学友
+- "情难自控" // 黎明
+- "无人之境(Live)" // 陈奕迅
+- "旧街角" // 连诗雅
+- "我代你哭" // 郑中基
+- "哪儿" // Lil' Ashes
+- "是但求其爱" // 陈奕迅
+- "后台" // 陈奕迅
+- "咖啡" // 张学友
+- "娱乐人生" // 陈蕾
+- "急救中" // Robynn & Kendy
+- "倾城" // 许美静
+- "朋友" // 谭咏麟
+- "哀樂無名" // 树莉莉 Serrini
+- "夜机" // 陈慧娴
+- "倾城 (Live)" // 陈奕迅
+- "一生中最爱 (Live)" // 李克勤, 谭咏麟
+- "广东十年爱情故事" // 广东雨神
+- "Stranger Under My Skin" // 陈奕迅
+- "勇" // 杨千嬅
+- "富士山下" // 陈奕迅
+- "飘雪" // 陈慧娴
+- "双人床的空位" // 周柏豪
+- "阿牛" // 陈奕迅
+- "告别娑婆" // 陈奕迅
+- "练习爱情" // 陈势安
+- "冤家" // 陈奕迅
+- "Let It Out" // 陈奕迅
+- "月球上的人" // 陈奕迅
+- "一句到尾" // 陈小春
+- "I Will Be Loving You" // 陈柏宇
+- "钻石败犬" // 古巨基
+- "给自己的情书" // 李克勤
+- "查无此字" // 林奕匡
+- "心仍是冷 (Live)" // 梅艳芳, 张学友
+- "天才白痴梦" // 许冠杰
+- "表情" // 许志安
+- "稀客" // 杨千嬅
+
+### 华语rap (549850599)
+- "纬哥" // Melo, 马思唯, 王以太
+- "抽象画家" // KKECHO, REDBOI
+- "坊间传说 Intro" // 泥鳅zinco
+- "Dangerous Tango（危险探戈）" // Shooter
+- "RIGHT NOW" // 功夫胖KUNGFU-PEN
+- "始途行者" // PRC, PRC HT, PRC Mission, DAMiao
+- "全球通缉WORLD'S WANTED" // 天府事变
+- "所以你睡了没" // 沙一汀EL
+- "草莓姜汁气泡" // 王唯灿, Sine马原
+- "加点料" // 土人儿TRE
+- "舔狗相对论" // 徐17
+- "荼蘼（TO ME）" // YSJ
+- "淦" // 20K, 田小班
+- "我的女孩" // SipSu小口酥, 王嘉懿
+- "我的暴脾气女孩" // zy哲研
+- "乌合之众（Prod.By Ice Paper）" // BEAT SHARE, 千新星GOTT
+- "寂寞芳心俱乐部" // 钟欣cent3e
+- "不跟你好了" // BigYear大年
+- "内圆外方" // Bo Peep
+- "The London (feat. J. Cole & Travis Scott)" // Young Thug, J. Cole, Travis Scott
+- "Feeling Tired (ft. ODD)" // 直火帮 Straight Fire Gang, ODD陈思键, yb
+- "Spend one life with me" // kim23, YC
+- "三分钟独步武林" // 安全着陆
+- "粉色季节" // 藤竹京
+- "断桥记" // Round_2, Ice Paper, 早安, 贰万
+- "如此包装（MC赵丽蓉）" // 官硕
+- "反面教材" // Kc
+- "HOLD MA HAND" // SIMBA辛巴, Vico, 派克特（PACT）, KEY.L刘聪
+- "Just Believe" // 顽童MJ116
+- "夜游症" // 安全着陆
+- "恍惚" // 蛋堡, JABBERLOOP
+- "嗯哼?" // 丸
+- "脱罪" // 顽童MJ116
+- "雨没停过" // 蛋堡
+- "记得我吗" // 陈冠希
+- "史诗" // 蛋堡
+- "潮 汐" // Kc
+- "Cody.G - 上个拜五" // AY楊佬叁
+- "跌进梦里" // Dr.Allen, CG
+- "Vinida -colorful world" // Freedom Plant Music
+
+### 欧美流行 (432966954)
+- "I Still Want Your Love (feat. Jinnie)" // Sam Ock, Jinnie
+- "24 Hours" // Anthony Russo
+- "KW" // Vansire
+- "Dogs (Original Version)" // HVOB
+- "EYE(S) (Live Session)" // LÜCY
+- "Mount Everest" // Labrinth
+- "King of Everything" // Dominic Fike
+- "feel u" // okayceci
+- "Wild Guess" // Spector
+- "Wishing Well" // Morphine
+- "Strange to Hear" // Sports
+- "Real Love" // illstrtd, Françoistunes
+- "LMFAO" // Rejjie Snow
+- "Champion" // Nav, Travis Scott
+- "Old Town Road (Remix)" // Lil Nas X, Billy Ray Cyrus
+- "Believer" // Imagine Dragons
+- "Симпа (Mikis Remix)" // RAIM, Artur, Adil
+- "Pretty Girl" // Clairo
+- "Honey (Ruck P Remix)" // Ruck P, Erykah Badu
+- "Seasons In The Sun" // Nirvana
+- "Ontario Gothic" // Foxes in Fiction
+- "What Do You Mean?" // Justin Bieber
+- "Into Dust" // Mazzy Star
+- "Dreams" // The Cranberries
+- "Sail" // AWOLNATION
+- "Why Are People Like That?" // Junior Wells
+- "Saturday Gigs (Album Version)" // Mott the Hoople
+- "Boo" // Pinback
+- "Love Zero" // The Prids
+- "West Coast" // Missio
+- "Take It High" // GRIZ, Ivan Neville
+- "Marfa" // Wildcat! Wildcat!
+- "far" // vietra
+- "we used to talk every night" // mxmtoon
+- "Try" // P!nk
+- "dream" // bao nhi
+- "Take My Breath Away" // Tashaki Miyaki
+- "Lover's Game" // Geographer
+- "This Must Be Hell (prod. Tau)" // VELVETEARS
+- "Unsung" // Helmet
+
+### rap (430978966)
+- "B***hface" // Kendrick Lamar
+- "Say Somethin' [feat. Nieve & KnowaKing & Adub & Tunji]" // SoulChef, Nieve, KnowaKing, Adub, Tunji
+- "Girls Want Girls" // Drake, Lil Baby
+- "Vitamins" // Qveen Herby
+- "Hit My Phone (feat. Kehlani)" // Megan Thee Stallion, Kehlani
+- "Moana" // G-Eazy, Jack Harlow
+- "Life We Chose" // Vin Jay, Futuristic
+- "Revenge" // Joyner Lucas
+- "Only God Can Judge Me" // 2Pac, Rappin' 4-Tay
+- "Just A Lil Bit" // 50 Cent
+- "Desoleil (Brilliant Corners)" // Loyle Carner, Sampha
+- "XL" // X-ecutioners, Large Professor
+- "Last Forever" // Russ, Rick Ross, Snoop Dogg
+- "Cold Rock a Party (Mousse T. Remix)" // MC Lyte
+- "Cocky" // A$AP Rocky, Gucci Mane, 21 Savage, London On Da Track
+- "Cold" // NEFFEX
+- "I Wish" // Tom MacDonald
+- "Hotline Bling" // Drake
+- "Molly (feat. Brendon Urie of Panic at the Disco)" // Lil Dicky, Brendon Urie
+- "the remedy for a broken heart (why am I so in love)" // XXXTENTACION
+- "Potato Salad" // Tyler, The Creator, A$AP Rocky
+- "Everybody Dies In Their Nightmares" // XXXTENTACION
+- "Rap Game Karate" // ShowYouSuck
+- "bounce" // Benny Mayne
+- "No Time" // The Sound Providers
+- "What They Do" // The Roots
+- "Empire State Of Mind" // JAY-Z, Alicia Keys
+- "The Train (feat. Carla Morrison)" // Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Carla Morrison
+- "Usual Suspect (Stretch Armstrong Remix)" // Big Noyd
+- "Fast Lane" // Bad Meets Evil
+- "Night Falls" // OmenXIII
+- "Stranger Things" // Joyner Lucas, Chris Brown
+- "Everyday" // A$AP Rocky, Rod Stewart, Miguel, Mark Ronson
+- "*SIDE A* NEKOHIME KINGDOM (prod. YUUTA)" // SHOUJO GENESIS
+- "01001011 01000100 01000001 00101011" // OmenXIII
+- "Dollaz & Sense" // DJ Quik
+- "Headlights" // Eminem, Nate Ruess
+- "Better In Time (Remix)" // Eminem, Leona Lewis
+- "Paris" // $uicideboy$
+- "Disco Inferno" // 50 Cent
+
+### 是暴雨，是雪崩 (442639671)
+- "Butterflies (on Luci's Way)" // *shels
+- "正 在 退 出 人 類 遊 戲 ▁ ▂ ▃" // Seto
+- "Sad Song" // Le Play
+- "The Thunderstorms I Brought" // U-Run
+- "11:45" // 戈多
+- "Rust Inside" // 惘闻
+- "L.I.F.E" // Rous
+- "Full Circle" // Glorie
+- "Static" // Godspeed You! Black Emperor
+- "In an Eight Track Universe" // The Seven Mile Journey
+- "All Of This" // Late June
+- "How Long Have We Been Here" // depression
+- "twilight" // no help
+- "September 5th" // Kyte
+- "雨天广场   【2007】" // 羊秘密
+- "Io" // Astralia
+- "Always and Uncomfortable Silence" // Epigram
+- "You will always be alone" // Dvalà
+- "would you miss me" // Cat naps
+- "I Gave You a Choice" // As the Stars Fall
+- "youcouldhavewarnedme" // depression, Siren
+- "Waiting (Prod . combination lock, color hue & harvest)" // Joey Smokes, frander
+- "Bird" // Kwoon
+- "standing barefoot at your side" // hateful
+- "A Song For Starlit Beaches" // Yndi Halda
+- "you are everything i'm not" // Scum
+- "Keep out" // killedmyself
+- "in death" // Drawing The Endless Shore
+- "I've been doing well" // EloimMeth
+- "terrible life" // jamie n ginger ale
+- "i don't know how to love" // Scum
+- "一个精神病患者的自言自语" // Azoy
+- "The Mystery of Olden" // The Seven Mile Journey
+- "2 Moments Of Clarity Before You Fall Asleep" // I Am No Hero
+- "Vale Of Tears" // Jay Clifford
+- "Wanna Know" // idealism
+- "Ghostless" // Escape the Day
+- "Clara [Sister]" // Elyon
+- "Release All Light" // De La Mancha
+- "Inspiral" // Leech
+
+### 是沉默寡言的小朋友 (697976760)
+- "People = Shit" // Richard Cheese
+- "Here Comes Santa Claus (Right Down Santa Claus Lane) (1947 Version)" // Gene Autry
+- "Quiereme" // Quadro Nuevo
+- "La Vie En Rose" // Inteus
+- "Poor Boy, Long Ways from Home" // Gus Cannon
+- "Soul & Mind" // E's Jammy Jam
+- "Per il mio amore" // Quadro Nuevo
+- "Good Old Days" // Dusko Goykovich
+- "Misty" // Ella Fitzgerald
+- "Histria De Un Amor" // Eddie Higgins Trio
+- "I'm Old Fashioned" // Chet Baker
+- "Digging My Potato" // Seatbelts
+- "In My Own Words (Instrumental)" // Funky DL
+- "Beauty Of Lie" // MasterClass
+- "for her." // Caleb Belkin
+- "Blue Moon" // Billie Holiday
+- "Chocolate and Chilli" // Brenda Boykin
+- "Si Tu Vois Ma Mere" // Sidney Bechet
+- "Bitty Boppy Betty" // Pink Martini
+- "Samba Cepeda" // Paul Desmond
+- "I Wish I Knew" // John Coltrane
+- "(It Takes) Two To Tango" // Lester Young
+- "Kissez in Gallop" // Club des Belugas
+- "Trouble" // Over the Rhine
+- "The Summer We Crossed Europe In The Rain" // Stacey Kent
+- "Don't Let Me Be Lonely Tonight" // David Benoit
+- "Creep" // Karen Souza
+- "Blues Deluxe" // Joe Bonamassa
+- "In The Mood" // Glenn Miller Orchestra
+- "Cheek to Cheek" // Tony O'Malley
+- "She" // Elvis Costello
+- "The Blue Notebooks" // Max Richter
+- "Chillaxin" // Euge Groove
+- "I Want To Be A Cowboy's Sweetheart" // Patsy Montana & The Prairie Ramblers
+- "Exactly Like You" // Count Basie
+- "Heartaches By The Number" // Guy Mitchell
+- "Civilization" // The Andrews Sisters
+- "You Never Can Tell (1964 Single Version)" // Chuck Berry
+- "Kathy's Waltz" // Dave Brubeck
+- "Let There Be Love (Remastered)" // Nat King Cole And George Shearing
+
+### 是被海浪冲在沙滩上的八爪鱼 (2014875162)
+- "비오는날" // dollyy99
+- "Amnesia (Prod Grabby)" // CIKI
+- "Syndrome" // CIKI
+- "사이" // CIKI
+- "love me" // e s o L, kumira, Sabo
+- "粉色季节" // 藤竹京
+- "LAST DANCE -KR Ver.- [BIGBANG JAPAN DOME TOUR 2017 -LAST DANCE-]" // BIGBANG
+- "LAST DANCE (TAEYANG 2017 WORLD TOUR <WHITE NIGHT> IN JAPAN)" // TAEYANG
+- "RUN" // BTS (防弹少年团)
+- "Boy In Luv" // BTS (防弹少年团)
+- "GOOD BOY(BIGBANG JAPAN DOME TOUR 2014~2015 "X")" // GD X TAEYANG
+- "상처만" // Bois
+- "03. Girl" // i.No, K.vsh
+- "without you" // whoosh, LILMONEY, rosy
+- "Kiss It Make It Better" // rosy
+- "Passion" // shogonodo
+- "in your arms" // saib.
+- "Slowdance" // s a y
+- "Pink Parlor" // rosy
+- "Slow Down" // rosy
+- "Blue" // BIGBANG
+- "Gentleman" // PSY
+- "IF YOU" // BIGBANG
+- "SOBER" // BIGBANG
+- "소년이여" // G-DRAGON
+- "청개구리" // PSY, G-DRAGON
+- "LOSER" // BIGBANG
+- "BLUE" // BIGBANG
+- "BAE BAE" // BIGBANG
+- "BAD BOY" // BIGBANG
+- "MONSTER" // BIGBANG
+- "Tonight" // BIGBANG
+- "Love Song" // BIGBANG
+- "Lie" // BIGBANG
+- "Haru Haru -하루 하루-" // BIGBANG
+- "Make Love (English Version)" // BIGBANG
+- "MAKE LOVE" // BIGBANG
+- "우산을 잃어버린 꿈" // Yoonguitar
+
+### 是用掉的萃取，破损的秒表Z (948568383)
+- "等待" // 黄绮珊
+- "风衣" // 孙燕姿
+- "他不爱我" // 莫文蔚
+- "接受" // 梁静茹
+- "随便你" // 张玉华
+- "静止" // 杨乃文
+- "Letting Go" // 蔡健雅
+- "时间之外的我们" // 岛屿心情
+- "像一句广告" // 陈奕迅
+- "只是不够爱" // 莫文蔚
+- "对等关系" // 李荣浩, 张惠妹
+- "深海" // 刘森
+- "I Hate Internet" // THE BOOTLEGS 靴腿
+- "促膝" // Nerve Passenger（神经旅人）
+- "与海无关" // 告五人
+- "对不起我做不到答应了你的事" // 康士坦的变化球
+- "林朵" // 黎忘年
+- "娜斯简卡，你是星星" // 动物园钉子户
+- "西伯利亚" // 与少年他, 许含光, Hello Nico
+- "隧道口虫鸣夜" // 动物园钉子户
+- "南方 (Live)" // 达达乐队
+- "我碍你" // 不靠谱组合
+- "第三人称" // 桃德李Todd Li
+- "游" // 余生
+- "送你匕首 demo" // 蛙池
+- "那些事情是真的有意思吗" // 当代电影大师
+- "吃掉我" // 歪歪歪
+- "一路向北" // 周杰伦
+- "还你" // 新学校合唱团
+- "冷血动物" // 谢天笑
+- "No Fear In My Heart" // 朴树
+- "没那么简单" // 黄小琥
+- "好胆你就来" // 张惠妹
+- "上野公园" // Atta Girl
+- "迫降" // 张伊美Lyla
+- "十万嬉皮" // 万能青年旅店
+- "不要说话" // 陈奕迅
+- "整座城市的安慰" // 陈势安
+- "开不了口" // 周杰伦
+- "安静" // 周杰伦
+
+### ♡ (2043881950)
+- "像 你 在 的 时 候 一 样" // 21st Century Schizoid Man
+- "Tokyo (Lo-Fi version)" // Leat'eq
+- "Shine for Me" // Codie
+- "柠檬水的香气和夏天的风." // Yoli
+- "Can't Do This Anymore (feat. Ivri)" // ondi vil, ivri
+- "Blue" // Softheart, guccihighwaters
+- "Tender Love" // Mounika., Ocie Elliott
+- "death bed - bonus remix" // Powfu, beabadoobee, blink-182
+- "Arberg-恋空（Koyama Ryosuke remix）" // Koyama Ryosuke
+- "對 方 與 你 發 起 ♡² 共 享" // Slitmy7, Natsu.
+- "Frankie Valli-Can't Take My Eyes Off You(Lofi)（ZHE remix）" // jelly
+- "下雨了我们快点回房间洗澡" // 田由甲
+- "♡" // Starsportsoldier
+- "❣️  =)" // Jack1936
+- "Malibuu (feat. Lani Renaldo)" // Matt DiMona, Lani Renaldo
+- "✿" // 周大发
+- "dream of me" // Jack CC, 40oz
+- "pure imagination" // Rook1e, J'san
+- "natsu" // DryJo, 10keys beats
+- "我 仍 记 得 那 天 你 奔 向 我 的 场 景" // 蝴蝶冰
+- "午夜带你去兜风" // 广恐
+- "Falling for U" // Peachy!, mxmtoon
+- "nobody" // Sarcastic Sounds, Beowülf
+- "Crystal Dolphin" // engelwood
+- "crystal dolphin" // engelwood
+- "你救了我，我将娶你为妻" // 三册柏
+- "guess how much i love you" // Cat naps
+- "如果给我一次机会" // MISTERK, 闪电
+- "你们要知道这是一首美少女才能听的歌！" // CupAISSS, 卡姆路
+- "把被子还给我！" // 苒
+- "playground of dreams" // Olivia Herdt
+- "farewell, my love" // J'san
+- "rainy road" // CHINESE
+- "you don't even have to try" // Elijah Who
+- "Katie Sky-Monsters（DryJo remix）" // DryJo
+- "I Can't Help" // Shoffy, Sarcastic Sounds
+- "The Jazzybones" // James Cole Pablo
+- "しあなた" // ldst
+- "昭 和 恋 爱 循 环" // 眠
+- "chẳng có gì vui đâu" // marlboro.
+- "ZOO BE ZOO" // SheldonLeeee
+- "愛野 美奈子" // 银河骑士GalaxyKnight
+- "I LOVE IT WHEN U CRY" // 劣
+- "ベビーガール  [with visuals]" // Mëi
+- "陪 我 抽 烟" // 幸子小姐拜托了
+- "春 . 光 . 乍 . 泄" // SheldonLeeee
+- "love expired." // SheldonLeeee
+- "日 暮 温 柔" // Riva
+- "i let her go. (prelude)" // Rook1e
+- "to the seaside..." // silky soap
+- "i think about u everyday <3" // txmmy two
+- "kiss" // eel.
+- "Listening To Another Sunny Day Makes Me Forget You" // Butterbeer
+- "afraid" // eel.
+- "i'm in love with u, sorry" // J'san
+- "why do i love you" // eel.
+- "蓝色大门（Fly Away Remix）" // 三册柏
+- "Night Breeze" // jinsang
+- "Ｂａｎｇｋｏｋ" // Chillvibe
+- "我叫赵英俊" // 张彵凡
+- "Love Is Pain" // HD Ramen
+- "feel like making luv." // SheldonLeeee
+- "love me down" // rainlord.
+- "Seba ft.Jbird" // Lord Roc
+- "pack my bags" // Sarcastic Sounds, ivri
+- "love." // Theysay.
+- "Sad" // HYESUNG
+- "Spike Spiegel." // saib.
+- "never gonna turn around (instrumental)" // matthew im
+- "I Have Love for Everyone Besides Myself." // barnes blvd.
+- "Sour Sweets" // Joey Pecoraro
+- "rain on me" // Joji
+- "None" // VELVETEARS
+- "reminisce" // Caleb Belkin
+- "Sinking" // Folsom
+- "I got faith in you" // Quinho
+- "Disappear" // KY DONG
+- "february" // luvbird
+- "Sorry, I Like You" // burbank
+- "Moonrise Kingdom" // prima
+- "Autumn Leaves" // prima
+- "call my name" // phaolobeats
+- "It's My Birthday" // Chuckee.
+- "Windy Samurai" // DOMINANT
+- "St Germain" // DJ Cam
+- "tired (Prod. chief)" // limbo
+- "Just Ask" // Weird Inside
+- "Knock Knock" // HYESUNG
+- "The Process" // LAKEY INSPIRED
+- "dolce & gabbana" // loveboi
+- "Rebirth of Cool" // DJ Cam
+- "もののけ姫" // 詹伟杰
+- "夜班车(「First Date俩少无猜」allenvee Bootleg)" // allenvee
+- "fun" // Meltycanon
+- "Lustdance" // Bona Fat
+- "get down wit ya bxxxh!  (prod. crwsox)" // michael swamp, bash murphy
+- "Blue" // Beatmachinearon
+- "Women (Album Edit)" // Nymano
+- "the eye of truth" // driver
+- "Baby Talk ベビー・トーク" // DENKI SAMA
+- "Heeled Shoes" // Samashi
+- "So Cute~" // Lopu$
+- "Pazz Jiano" // I eat Plants for a living
+- "柴 鱼 の c a l l i n g【已售】" // 幸子小姐拜托了
+- "D a n c e   D a n c e" // Lopu$
+- "寂寞的熱帶魚" // StrawberryPapa
+- "Smile" // Nohidea, BEN BEAL, Sophie Meiers
+- "This Time (with you)" // Aritus
+- "Sunset Blues" // cadit
+- "No.999" // nepo
+- "morning flip" // StrawberryPapa
+- "Jealous Guy" // Donny Hathaway
+- "brasil." // jou beats.
+- "不 如 和 我 虛 度 時 光 啊" // adan
+- "Don't Know Why" // questional
+- "loveme" // peachy, Duendita
+- "the moon song" // HONEY ♨️
+- "Awake To You" // Flamingosis
+- "ʟᴏᴠᴇ ʜᴇᴀʀᴛラブ・ハート♥" // DENKI SAMA
+- "sunlight" // Jack CC
+- "Diamond Dreams" // Lazy Lewis
+- "Ｓ" // Lopu$
+- "Everywhere" // Gold Midas
+- "Dont Be Lonely" // BKEEFE
+- "i'm in love with you" // Saen.
+- "seaside lounge" // engelwood
+- "Dreams" // Joakim Karud
+- "nothing was the same" // Cat naps
+- "Will You Stay Here with Me" // Tomppabeats
+- "comet" // In Love With A Ghost
+- "carry on." // tkdwn.
+- "i'm so alone" // datfootdive
+- "Secret Sauce" // Jeff kaale, Cookin Soul
+- "getsomerest:sleepwell" // quickly, quickly
+- "Roses" // Jordan elgie
+- "Strawberry Kisses" // Olivia Herdt
+- "Komorebi" // aru.
+- "another year✨" // fragile
+- "in_luv" // Emune
+- "Whenever It Rains, I Feel so Free" // Tomppabeats
+- "and my life turned around" // olli
+- "feelings" // Sky.High
+- "im in control (nilas flip)" // nilas, AlunaGeorge, loveboi
+- "Am I a Girl? Am I a Boy? Do I Really Care?" // In Love With A Ghost
+- "July" // LJones
+- "Chamomile Tea" // Chance Thrash
+- "First Kiss" // Elijah Who
+- "RAIN" // kuudere
+- "I fall in love,too easily" // Caleb Belkin
+- "My Love Is Strong" // Mr.Woox, Mounika.
+- "i still get butterflies" // Elijah Who
+- "i like you, i love you" // longlost
+- "free from these chains" // Otxhello
+- "Summer of Our Discontent" // Sugar Candy Mountain
+- "愛はどこにある？" // Saito
+- "bebop;" // bsd.u
+- "Wii Goin Shoppin BICH" // SPACEGIRL GEMMY
+- "when we..." // silky soap
+- "Unfamiliar Energy" // Sophie Meiers, halpe
+- "Loaleqid" // Folsom
+- "Never Wanna Leave" // Hate Drugs
+- "withu" // BLVK
+- "you and i" // barnes blvd.
+- "サムライチ" // hollow sol
+- "<3" // matt finnegan
+- "soda city funk" // Tim Legend
+- "Cherry Pepsi" // Skylar Spence
+- "It Begins" // WΔll Flowers
+- "Pink Parlor" // rosy
+- "Jazz & Rain (Album Edit)" // Nymano
+- "walk with me" // tymú
+- "Misty" // Floppy Circus
+- "ANIME BAE" // ローマンRoman
+- "It's 1:36 am and i cant stop thinking about you.  (Prod. ROOK1E)" // Supercason, Rook1e
+- "Flowers" // Pop Up!
+- "ø Skip Swing ø" // Vantage
+- "romance" // Baq5
+- "Splendor" // YUNG BAE
+- "ur face" // utopyan
+- "Blatant Plagiarism" // GHOST DATA
+- "alone together." // Rook1e, khai dreams
+- "June Gloom." // prima
+- "You Promised You'd Never Forget Me" // Senbeii
+- "∞【 Rediscover 】∞" // Vantage
+- "Môi Cam" // ＬＡＲＲＩＡ.
+- "I'm in love" // Elijah Who
+- "Fever (Medley Song)" // rosy
+- "Sunday Morning" // occupé
+- "Little Sack Of Sugar" // Elizabeth Mitchell
+- "Homecoming // Memories" // jinsang
+- "ㅤ" // Setton
+- "Little Panda Bear" // Kimya Dawson
+- "baby" // Alembic
+- "✧ ♥ เ ๓เร ย ร๏ ร๏ ร๏ ๓ยςђ ♥ ✧" // เђคtє๓yรєlŦ
+- "goodbye" // Tomppabeats
+- "if only." // Rook1e
+- "young luv" // Rook1e
+- "You're Cute" // Tomppabeats
+- "i want to love you but i can't" // Rook1e
+- "bubblegum." // barnes blvd.
+- "Untitled" // LiL BO WEEP
+- "G.B.D. teaser" // nihilyst-chan
+- "Bubble Gum" // Clairo
+- "pure imagination (dotan negrin x prismatic mantis flip)" // future james
+- "bạc sỉu n' chill" // chjuljnh
+- "Once You've Met Someone, You Never Really Forget Them" // Moments With You
+- "id like to walk around in your mind someday" // Inteus
+- "I've got her to love" // Elijah Who
+
+### 是过期的牛奶，腐烂的橘子 (494502924)
+- "Scopin" // Kordhell（Mick Kenny）
+- "BUUMMM (Remix)" // Olli aka Mercy-1
+- "Power" // Axero
+- "Fireball" // Gent & Jawns
+- "Lean On (CRNKN Remix)" // Major Lazer, DJ Snake, MØ, CRNKN
+- "State of Mind" // Ehrling
+- "Ticking" // TIN
+- "San Andreas (Radio Edit)" // Groove Delight
+- "Locke" // PYLOT
+- "Overthinker" // INZO
+- "Sweet Dreams (Ummet Ozcan Remix)" // Ummet Ozcan, Eurythmics
+- "Blah Blah Blah (Bassjackers Remix)" // Bassjackers, Armin van Buuren
+- "Jason.c - Earthquake(Jason.c Extended Mix)" // Jason.c
+- "Make You Hustle" // Croatia Squad
+- "Yumé" // Daitshi
+- "Out of Time (feat. Eric Lumiere) [Sagan Remix]" // Shane 54, Cubicore, Eric Lumiere, Sagan
+- "Five Hours" // Deorro
+- "Tokyo Hot" // Z3BROTHER
+- "BassJam (Remix)" // LevitateXC, Blue Mirror
+- "Klanga (De Hofnar Remix)" // De Hofnar, Gostan
+- "Surprise Me (Original Mix)" // Worezh
+- "Bring Back The Summer (Not Your Dope Remix)" // Not Your Dope, Rain Man, Oly
+- "Cymatics" // John Stanford
+- "Believe (Original Mix)" // Thomas Gold, Bright Lights
+- "Step Into Infinity" // Alwone
+- "Break It Down (Overwatch Remix)" // SharaX
+- "Get Down" // Teminite
+- "YearMix 2015" // NEXU
+- "Energy Drink" // Virtual Riot
+- "#SELFIE (Instrumental Mix)" // The Chainsmokers
+- "Ice Cream" // OMFG
+- "Sparks" // Elektronomia
+- "Glorious (OLWIK Remix)" // Synchronice, Kasum, OLWIK
+- "C h e r r y" // Altitude.
+- "Bring Back the Summer (feat. OLY)" // Rain Man, Oly
+- "Groovejet (Andrey Exx & Fomichev Radio Edit)" // Lissat & Voltaxx, Marc Fisher
+- "Missing (feat. Mingue)" // EDX, Mingue
+- "Hurricane (Arty Remix)" // Halsey, ARTY
+- "When The Earth Goes Dark" // STARLYTE, Brenton Mattheus
+- "Highland" // Canvai
+
+### 是墙角落灰的布偶熊 (697872474)
+- "Lost" // Lost Sky
+- "So Say We All" // Audiomachine
+- "The Avengers" // Alan Silvestri
+- "when the spring comes" // sergey saliev
+- "The Ecstasy of Gold - L'Estasi Dell'oro" // Ennio Morricone, Edda Dell'Orso
+- "Reminiscence" // Alexey Omelchuk
+- "In The House - In A Heartbeat" // John Murphy
+- "Empire Of Angels" // Two Steps From Hell
+- "Eternity" // Liquid Cinema
+- "Borealis" // Jo Blankenburg
+- "Abyss" // Jo Blankenburg
+- "Pitcairn Story" // Michael Conn
+- "一代宗师" // 川井憲次
+- "Pacific Rim (feat. Tom Morello)" // Ramin Djawadi, Tom Morello
+- "Breath and Life" // Audiomachine
+- "One Minute Of Proud" // Various Artists
+- "He's a Pirate" // Klaus Badelt
+- "Hero's Theme" // Steven Burke
+- "Go Time" // Mark Petrie
+- "Ultraviolence" // Cliff Lin
+- "ツナ覚醒" // 佐橋俊彦
+- "Victory" // Two Steps From Hell, Thomas Bergersen
+- "Awake" // Full Tilt
+- "The big action" // Various Artists
+- "Rise - Epic Music" // John Dreamer
+- "Angels Will Rise" // Twisted Jukebox
+
+### 是来不及告别的站台票 (697826952)
+- "明日を信じて(フィルムバージョン)" // 西村由紀江
+- "Trio In E-Flat, Op. 100 (Excerpt)" // Howard Blake
+- "Do You?" // Yiruma
+- "這個聖誕如果下雪就好了" // 凡以三
+- "Dark House" // Robert Haigh
+- "Polonaise" // 梅林茂
+- "海の形" // 昙轩
+- "Shinjuku" // just big hills
+- "Time" // Cat naps
+- "Maria Elena" // Los Índios Tabajaras
+- "プロポーズ" // 春畑道哉
+- "ζ" // α·Pav
+- "Desolation" // Dave Greening
+- "8 Humoresques, Op. 101, B. 187:No. 7, Poco lento e grazioso (Transcribed by Oscar Morawetz for Violin, Cello & Orchestra)" // Seiji Ozawa, 马友友, Itzhak Perlman, Boston Symphony Orchestra
+- "3055" // Ólafur Arnalds
+- "Waltz No.10 in B Minor, Op.69 No.2" // Claudio Arrau
+- "Concerto in D Minor after Marcello, BWV 974:II. Adagio" // Glenn Gould
+- "Space Lion" // 菅野よう子
+- "Goodnight Julia" // Seatbelts
+- "i just want to be happy" // Elijah Who
+- "Symfoni A' Rændråfe (Symphony of Raindrops)" // So I'm An Islander
+- "沉醉不知处" // 沼泽
+- "浮游在海上的岛屿／潜沉于水下的人们" // Cicada
+- "Tomorrow's Song" // Ólafur Arnalds
+- "But you’re already gone" // Xeuphoria
+- "Threnody" // Goldmund
+- "You'll Be Safe Here" // Stars As Lights
+- "Comptine d'un autre été l'après midi (Live)" // Yann Tiersen
+- "Cedars of Lebanon" // Steve Barakatt
+- "Windmills Of Your Mind" // Sally Harmon
+- "Fyrsta" // Ólafur Arnalds
+- "Dance of a Hummingbird" // Ernesto Cortazar
+- "chocolat" // nunu
+- "Starlight Memories" // Dennis Kuo
+- "The Wind Sings" // Goldmund
+- "Olimpica" // Roberto Cacciapaglia
+- "Runner" // Dustin O'Halloran
+- "Prélude" // Alexandra Streliski
+- "Opus 37" // Dustin O'Halloran
+- "Sobre a brevidade da vida" // Andrei Machado
+
+### 日语 (782258461)
+- "リナリア" // 日向文
+- "Sakura" // DEAN FUJIOKA
+- "爽健美茶のラップ" // chelmico
+- "明日の朝には" // ハンバート ハンバート
+- "憂一乗" // ヨルシカ
+- "月" // Gorilla Attack
+- "灯火" // FLOWER FLOWER
+- "少年は梦の中 (ALTERNATE MIX)" // ゆらゆら帝国
+- "モンキージョージ" // 綿めぐみ
+- "Fresh Go" // SPiCYSOL
+- "ふたりごと" // 茶泡饭, kobasolo, 春茶
+- "さよならグッバイ (Voice Memo)" // 鎖那
+- "三月は夜の底" // 古川本舗, ちひた
+- "コイワズライ" // Aimer
+- "グルグル" // みゆな
+- "summertime" // cinnamons, evening cinema
+- "カタオモイ" // Aimer
+- "かわいいひと" // CHAI
+- "星屑ビーナス" // Aimer
+- "Rage Your Dream" // m.o.v.e
+- "君が好きだと叫びたい" // BAAD
+- "ハーフムーン･セレナーデ" // 河合奈保子
+- "アスノヨゾラ哨戒班" // Reol
+- "傷潮溺亡" // 赤ティン
+- "夏令时记录(piano.ver)" // ゆめこ
+- "君は口内炎" // ef
+- "曇のち雨" // なゆごろう
+- "ハロ/ハワユmix" // 鹿乃
+- "懺悔録" // 黒木渚
+- "私の言葉" // 久保ユリカ
+- "かざぐるまの恋" // fifi léger(ゆうり)
+- "僕と月の話" // ラックライフ
+- "さようなら、花泥棒さん (cover)" // 鎖那
+- "ガリレオ" // THE MUSMUS
+- "三線の花" // BEGIN
+- "POSE" // 辻詩音
+- "Alice（Cover 古川本舗）" // 米白
+- "ハルノユキ" // リリィ、さよなら。
+- "僕は君に恋をする" // Naomile
+- "あたし天使の堪忍袋" // 大森靖子
+
+### 器乐电子 (697874000)
+- "Roi (Instrumental)" // sin, ？
+- "Megalo Box OST （ Intermission）" // w8
+- "蝉鸣的意义是帮我想你" // 陈萝莉
+- "Shake Down" // Jules Gaia
+- "午夜带你去兜风" // 广恐
+- "Stranger Things" // Kyle Dixon & Michael Stein
+- "二踢脚" // 早西
+- "hope" // Tim Legend
+- "someday, somewhere" // Cat naps
+- "ON TOP" // the girl next door, WMD
+- "Summer's Day" // jinsang
+- "happy endings" // through & through, Sky.High
+- "Wildflower" // Hank Crawford
+- "梦之安魂曲CG版" // Various Artists
+- "N↓DA↑GI↑NA↓DA☆" // 井内啓二
+- "FIGHT" // Zagor
+- "My NightⅠ" // けんたろう
+- "夕阳山顶" // 李戈
+- "Ágúst" // Ólafur Arnalds
+- "Main Titles" // Charlie Clouser
+- "Trinity: Con la Stella Di Vicesceriffo" // Franco Micalizzi
+- "Blue" // Rob Simonsen
+- "Tank!(TV Edit)" // Seatbelts
+- "Lazy Afternoon" // Elyonbeats
+- "Saturday Evening" // Aso
+- "Sonates Pour Violon & Piano – Sonate N°5 En Fa Majeur, Op.24 ”Le Printemps”:IV Rondo (Allegro Ma Non Troppo)" // Ludwig van Beethoven
+- "Touch the Rain" // Jannik
+- "Rue des trois frères" // Fabrizio Paterlini
+- "The Entertainer" // Scott Joplin
+- "Clowns Are Scary" // Simon Viklund
+- "L'été indien" // Quadro Nuevo
+- "Passion" // Romane
+- "Fantasia" // Armik
+- "Volver (from 'El Dìa Que Me Quieras')" // Quadro Nuevo
+- "Santorini" // Yanni
+- "Polska" // Sava
+- "賭神" // 卢冠廷
+- "Maria Bona (阿飞正传)" // Xavier Cugat
+- "Because of You" // Josh Vietti
+- "Looking with Cely" // Robert Bonfiglio
+
+### 情绪肇事逃逸的2022年度歌单 (7867131037)
+- "没那么简单" // 黄小琥
+- "枫叶" // 伍佰 & China Blue
+- "钢铁男子" // 伍佰 & China Blue
+- "彩虹" // 伍佰 & China Blue
+- "痛哭的人" // 伍佰 & China Blue
+- "无人之境" // 陈奕迅
+- "晚风" // 伍佰 & China Blue
+- "无尽闪亮的哀愁" // 伍佰 & China Blue
+- "坚强的理由" // 莫文蔚, 伍佰
+- "无条件 (Live)" // 陈奕迅
+
+### 情绪肇事逃逸的2021年度歌单 (7175175923)
+- "我的天" // 张敬轩
+- "寄生虫的想法" // 狗毛
+- "裸奔去大海" // 小缪
+- "Regent's Park" // Bruno Major
+- "唐老鸭" // NickTheWorld
+- "温蒂公主的侍卫" // 告五人
+- "STAY" // Norah Benatia
+- "French Fries With Pepper" // Morphine
+- "拜托" // 夏日入侵企画
+- "44 Seconds Road Movie" // SoulFa 灵魂沙发
+
+### 情绪肇事逃逸的2020年度歌单 (5410665562)
+- "绝对空虚" // 蔡枫华
+- "Time Flies" // Drake
+- "无人之境" // 陈奕迅
+- "花.间.酒" // 澄海伯伯, 超级橘子Orange, River
+- "Must Be" // Rockie Fresh, Chris Brown
+- "不为谁而作的歌" // 林俊杰
+- "10%" // SynBlazer
+- "let's be lazy together" // biosphere
+- "安平之光" // イルカポリス 海豚刑警
+- "光·白" // 柳爽
+
+### Equivalency的2019年度歌单 (3144547584)
+- "Sail" // AWOLNATION
+- "水星记" // 郭顶
+- "渐渐" // 陈奕迅, eason and the duo band
+- "姑娘 漂亮 (Live)" // 何勇
+- "Lover Boy 88" // Higher Brothers, Phum Viphurit
+- "年少有为" // 李荣浩
+- "夏日限定" // 很美味, 银河骑士GalaxyKnight, 霓虹歌舞厅
+- "η" // α·Pav
+- "Falling" // Trevor Daniel
+
+### 京剧 (2176381194)
+- "武家坡" // 杜鹏, 王蓉蓉, 瑞鸣音乐
+- "耳听得悲声惨心中如捣" // 迟小秋
+- "单弦-风雨归舟" // 群星
+- "剑阁闻铃" // 骆玉笙
+- "丑末寅初" // 骆玉笙
+- "启幕" // 赵季平
+- "长生殿 宫怨   俞调   评弹" // 张建珍, 瑞鸣音乐
+- "将进酒 关栋天" // 关栋天, 常静, 瑞鸣音乐
+- "四郎探母-听他言吓得我浑身是汗" // 于魁智
+- "智斗(《沙家浜》)" // 群星
+- "《武家坡》 薛平贵 王宝钏 苏龙魏虎为媒证" // 于魁智
+- "大鼓 丑末寅初 京韵" // 群星
+- "空城计 我本是卧龙岗散淡的人" // 张克
+- "第六场 打进匪窟" // 群星
+- "第五场 打虎上山" // 群星
+- "快活林" // 盖叫天
+- "红灯记" // 钱浩梁, 刘长瑜, 高玉倩
+- "锁五龙" // 裘盛戎
+- "甘露寺" // 马连良
+- "贵妃醉酒" // 温如华
+- "霸王别姬" // 李岩, 温如华
+- "春江花月夜 于魁智 李胜素" // 于魁智, 李胜素, 瑞鸣音乐
+- "我们是工农子弟兵" // 沈金波
+- "智取威虎山" // 童祥苓
+- "霸王别姬" // 梅兰芳
+- "沙家浜" // 马长礼, 周和桐, 赵燕侠
+- "落幕" // 赵季平
+
+### 昆曲 (2176386615)
+- "浣纱记.寄子(胜如花)" // 计镇华
+- "烂柯山·痴梦 (渔灯儿)(锦渔灯)" // 梁谷音
+- "蝴蝶梦·说亲 (锦缠道)" // 梁谷音
+- "寻梦.忒忒令 “那一答可是湖山石边”" // 张继青
+- "离魂.集贤宾 “海天悠、问冰蟾何处涌”" // 张继青
+- "玉簪记.琴挑(朝元歌)" // 蔡正仁
+- "千忠戮.惨睹 (锦芙蓉)" // 蔡正仁
+- "玉簪记.秋江(小桃红)(五般宜)" // 岳美缇
+- "《千忠戮.惨睹》 锦芙蓉" // 群星
+- "《雷锋塔.烧香》 三仙桥" // 群星
+- "《长生殿.哭像》 快活三 朝天子" // 群星
+- "《玉簪记.琴挑》 懒画眉" // 群星
+- "《玉簪记.琴挑》 前腔" // 群星
+- "《牡丹亭.惊梦》 山坡羊" // 群星
+- "《长生殿.絮阁》 刮地风" // 群星
+- "《铁冠图.刺虎》 朝天子" // 群星
+- "《西游记.认子》 梧叶儿 醋葫芦" // 群星
+- "《邯郸梦.三醉》 红绣鞋" // 群星
+- "《邯郸梦.三醉》 斗鹌鹑 小上楼" // 群星
+- "《牡丹亭.硬拷》 折桂令" // 群星
+- "《琵琶记.盘夫》 江头金桂" // 群星
+- "《紫钗记.折柳》寄生草" // 群星
+- "《烂柯山.痴梦》 锁南枝 前腔" // 群星
+- "《琵琶记.廊会》 二郎神" // 群星
+- "《紫钗记.阳关》 解三酲" // 群星
+- "《蝴蝶梦.回话》 喜迁莺" // 群星
+- "《玉簪记.琴挑》 朝元歌" // 群星
+- "《牡丹亭.惊梦》 山坡羊" // 群星
+- "《长生殿.惊变》 泣颜回" // 群星
+- "《雷锋塔.断桥》 金络索" // 群星
+- "《荆钗记.开眼上路》 八声甘州" // 群星
+- "《长生殿.弹词》 一枝花" // 群星
+- "《长生殿.弹词》 三转" // 群星
+- "《长生殿.弹词》 六转" // 群星
+- "《长生殿.弹词》 尾声" // 群星
+- "《水浒传.借茶》 一封书 醉罗歌 前腔" // 群星
+- "《水浒传.活捉》 骂玉郎" // 群星
+- "《红梨记.醉枣》 满庭芳 小上楼" // 群星
+- "《孽海记.下山》 江头金桂" // 群星
+- "风吹荷叶煞  孽海记思凡" // 余彬, 瑞鸣音乐
+
+### 眉目如画 (697801974)
+- "你在何地" // 张国荣
+- "挪亚方舟" // 张国荣
+- "春夏秋冬" // 张国荣
+- "隔空对话" // 梁朝伟
+- "客途秋恨 (Live)" // 张国荣
+- "A Thousand Dreams Of You" // 张国荣
+- "Love Like Magic" // 张国荣
+- "真相" // 张国荣
+- "电风扇" // 张国荣
+- "取暖" // 张国荣
+- "无形锁扣" // 张国荣
+- "迷惑我" // 张国荣
+- "默默向上游" // 张国荣
+- "I Like Dreaming" // 张国荣
+- "Monica" // 张国荣
+- "缘份" // 张国荣, 梅艳芳
+- "为妳锺情" // 张国荣
+- "红" // 张国荣
+- "爱火" // 张国荣
+- "拒绝再玩" // 张国荣
+- "够了" // 张国荣
+- "奔向未来日子" // 张国荣
+- "贴身" // 张国荣
+- "由零开始" // 张国荣
+- "明星" // 张国荣
+- "Miss You Much" // 张国荣
+- "今生今世(电影版)" // 张国荣
+- "你我之间" // 张国荣
+- "左右手" // 张国荣
+- "陪你倒数" // 张国荣
+- "大热" // 张国荣
+- "春光乍泄" // 张国荣
+- "冤家" // 张国荣
+- "有心人" // 张国荣
+- "当爱已成往事" // 张国荣
+- "午后红茶" // 张国荣
+- "侯斯顿之恋" // 张国荣
+- "寂寞有害(Live)" // 张国荣
+- "红蝴蝶" // 张国荣
+- "敢爱" // 张国荣
+
+### 死亡诗社 (980639371)
+- "An American Prayer" // Jim Morrison, The Doors
+- "烈火灯蛾" // 张国荣
+- "Slideshow at Free University" // Le Tigre
+- "下雨了" // 窦唯, 朝简
+- "藍色大門" // Motive蓝吉
+- "陌生女人的来信" // UmzBeatz
+- "我们不要再通信了" // 万芳
+- "Hi There" // 康士坦的变化球
+- "回忆如同猛兽，我们手无寸铁" // 野岸刊
+- "三毛：我最爱的人" // 眭澔平
+- "妈妈睡了" // 陈绮贞
+- "Minutes in the World 世界呢分钟" // Kidney 腰乐队
+- "坐火车到传说中的湘南海岸" // 陈绮贞
+- "无法剪辑的电影" // 刮刮乐
+- "你救了我，我将娶你为妻" // 三册柏
+- "这么多年后+O.S. G" // 黄韵玲
+- "牯岭街少年(Are you lonesome tonight remix)" // 三册柏
+- "雪花的仪式(井山 读本)" // 林宥嘉
+- "二月的素描与光" // 低苦艾
+- "天空是蓝的，我追求幸福的方法也是（feat.鲸鱼马戏团）" // 王大卫与社会诗歌
+- "Сталкер(路边野餐)" // 鱼千
+- "插曲四" // Xavier Cugat
+- "插曲二" // Xavier Cugat
+- "插曲三" // Xavier Cugat
+- "插曲一" // Xavier Cugat
+- "插曲七" // Xavier Cugat
+- "L.O.V.E" // Rous
+- "把人民币归还社会（声音·生活系列NO.2）" // 熊熊作业
+- "One day of office（办公室的一天）" // 熊熊作业
+- "房子" // 嘿！！！
+- "The Gettysburg Address" // Johnny Cash
+- "20090124" // Armand Tanzarian
+- "20090207" // Armand Tanzarian
+- "20090214" // Armand Tanzarian
+- "20090131" // Armand Tanzarian
+- "Enchanted Tales" // Audrey Hepburn
+- "Our History Will Be What We Make of It" // Maybeshewill
+- "Sonnet 18 by William Shakespeare Beethoven - Piano Sonata No.8 First Movement (excerpt)." // Joanna Lumley
+- "Beat Hotel" // Allan Taylor
+- "I Wandered Lonely As A Cloud by William Wordsworth. Tchaikovsky - Piano Concerto No.1 - 2nd Movement (excerpt)." // Honor Blackman
+
+### 条子问我什么歌 (438085590)
+- "Dogs (Original Version)" // HVOB
+- "Black Gun (English Version)" // Happy People
+- "Squad Goals (Feat. Megagone)" // Dan Lypher
+- "一人我饮酒醉" // 高迪
+- "哥 只是个传说" // 陈旭
+- "Boom" // CANDYLX
+- "BUSTER" // $atori Zoom
+- "Nášlap" // DJ Fatte
+- "Fiery Sky" // Jarico
+- "外文英文劲爆舞曲" // DJ小啡
+- "Boost Sound #1" // 頭文字D
+- "Interlude 1" // Mr. Magic
+- "Petstuffers" // Gerald Cosgrove, Alice Saltzman
+- "Tempted" // Squeeze
+- "Outro" // DJ Adam First
+- "DJ Fernando Martínez" // Frank Chávez
+- "Synth and Jon" // Soundtrack
+- "Possession of a Weapon" // Caitlyn Scarlett
+- "Aubrih" // Jovin
+- "Cha - Cha - Cha" // Finzy Kontini
+- "Fiona Coyne" // Skylar Spence
+- "全中文国粤语Club音乐激情摇头串烧" // Popeye明少
+- "唉声叹气 (DJ版)" // 承利
+- "Gloves 2 Ali" // 陈光荣
+- "Lost Good Things" // 陈光荣
+- "The Next Episode" // Dr. Dre, Snoop Dogg, Nate Dogg
+- "First killing" // 陈勋奇
+- "The Good, the Bad and the Ugly - Il Buono, Il Brutto, Il Cattivo (Titles)" // Ennio Morricone
+- "We Roll" // 陈光荣
+- "Take Me Home,Country Roads" // John Denver
+- "Surrender" // Tinsley Ellis
+- "New Order" // Dabeull, Holybrune
+- "Give You Up (Darius Remix) [feat. KLP]" // Le Crayon
+- "Intro AE 86" // 陈光荣
+- "99 Problems" // Hugo
+- "Burnin' Up (Aero Chord Remix)" // Jessie J, 2 Chainz, Aero Chord
+- "I Heard It Through the Grapevine" // Creedence Clearwater Revival
+- "I Bet She Knows" // Tanya Tucker
+- "The Wicked Ones" // DOROTHY
+- "What Kind Of Woman Is This?" // Buddy Guy
+
+### 伍佰&China Blue精选集 (7383618953)
+- "一点点" // 伍佰 & China Blue
+- "追追追 (Live)" // 黄妃, 苏慧伦
+- "你爱我" // 伍佰
+- "爱你一万年" // 伍佰
+- "挪威的森林(Live)" // 伍佰 & China Blue
+- "一个人" // 杨乃文, 伍佰
+- "最初的地方 (Live)" // 伍佰 & China Blue, 杨乃文
+- "暴雨" // 伍佰 & China Blue
+- "孤星泪 (Live)" // 伍佰 & China Blue
+- "最后是温柔" // 伍佰 & China Blue
+- "一千万个理由" // 伍佰 & China Blue
+- "再度重相逢" // 伍佰 & China Blue
+- "树风 (Live)" // 伍佰 & China Blue
+- "浪人情歌 (Live)" // 刘若英, 伍佰, China Blue
+- "坚强的理由" // 莫文蔚, 伍佰
+- "世界第一等(Live)" // 伍佰 & China Blue
+- "下港人在台北市(Live)" // 伍佰 & China Blue
+- "枫叶(Live)" // 伍佰 & China Blue
+- "夏夜晚风(Live)" // 伍佰 & China Blue
+- "春花秋月(Live)" // 伍佰 & China Blue
+- "爱你越来越多" // 伍佰 & China Blue
+- "夜照亮了夜" // 伍佰 & China Blue
+- "痛哭的人" // 伍佰 & China Blue
+- "树枝孤鸟" // 伍佰 & China Blue
+- "枫叶" // 伍佰 & China Blue
+- "被动(Live)" // 伍佰 & China Blue
+- "少年，安啦！" // 伍佰 & China Blue
+- "随风而去" // 伍佰 & China Blue
+- "挪威的森林" // 伍佰 & China Blue
+- "Last Dance" // 伍佰 & China Blue
+- "爱情的尽头(The End of Love)" // 伍佰 & China Blue
+- "夏夜晚风" // 伍佰 & China Blue
+- "浪人情歌" // 伍佰 & China Blue
+- "亲爱的你" // 伍佰 & China Blue
+- "一亲红颜" // 伍佰 & China Blue
+- "牵挂" // 伍佰 & China Blue
+- "199玫瑰" // 伍佰 & China Blue
+- "钢铁男子" // 伍佰 & China Blue
+- "一生最爱的人" // 伍佰 & China Blue
+- "与你到永久" // 伍佰 & China Blue
+
+### PZZHB (14041051338)
+- "Tip Tip" // 文社长
+- "Intoxicated" // Black Atlass
+- "Suffer" // Charlie Puth
+- "Put A Little Umph In It (Album Version)" // Jagged Edge, Ashanti
+- "Fantasizin" // Deep Side
+- "Say It." // Ebz the Artist
+- "Alone With You" // Ashlee
+- "Dark & Stormy" // Croosh
+- "say "i love you"" // Demxntia
+- "clara la san want u - Slowed + Reverb" // Tidiet, Jutidy
+- "Hostage" // elzio
+- "Serpent" // Dahl_
+- "Want U" // internet archives, Exieez
+- "float" // sturling.
+- "Distant" // articat, Josiah Saav
+- "Ride or Die" // Rola
+- "stargirl" // ADTurnUp
+- "2 Am (Prod. Dntst & Berg)" // Emma Sameth, Berg, DNTST
+- "Earned It" // The Weeknd
+- "VHS" // MyKey
+
+### Purple Dragons (VIP)蹦迪垃圾 (2531923303)
+- "Why (Mazza Edit)" // Klaas, Mazza
+- "That Drop" // Hans李瀚思, Iso7I, ECHO STAGE
+- "Prison Riot" // Flosstradamus, GTA, Lil Jon
+- "I Want You Know (Original Mix)" // Diskoflex
+- "Bubblegum" // Sikdope, ZOOTAH
+- "THIS TIME (GOMMI X TYEGUYS Remix)" // GOMMI, Kayzo, TYEGUYS
+- "All In The Bass Trap" // 杨曦然Andy
+- "Dog off (VESK GREEN Giaoleg)" // VESK GREEN 青菜
+- "Waist Time" // Diplo, Autoerotique
+- "KNAI" // Deltabot
+- "Pop Dat (曲少臣 Bootleg)" // 曲少臣
+- "PYRO" // Chester Young, Castion
+- "Sound Barrier (Original Mix)" // Coone, Bassjackers, GLDY LX
+- "Down with Me" // DJ Isaac
+- "Warriors of the Night" // Datsik, Virtual Riot
+- "Butt is Hot" // Wanna Wake
+- "hardwell/W&W/Kungs & Cookin' on 3 Burners-Live The Night vs This Girl (Mashup)（Robert SangMing Remix）" // Robert SangMing
+- "Earthquake (Original Mix)" // Riot Ten, Born I Music, Extra Terra
+- "Great Spirit (Extended Mix)" // Armin van Buuren, Vini Vici, Hilight Tribe
+- "Steven Vegas-The Witch Tequila （Micoco Mashup）（Micoco靖雯雯雯 remix）" // Lunak
+- "The Third Invasion (Official Masters of Hardcore Austria 2018 Anthem)" // Anime, Dave Revan
+- "Lazor 3000" // Eptic, Habstrakt
+- "Brass" // Dirty Rush & Gregor Es
+- "Snakes" // Sikdope
+- "Ruffneck (Chodegang Remix)" // ChodeGang, Skrillex
+- "Rail Breaker (feat. Rico Act) (MONXX Remix)" // Riot Ten, MONXX, Rico Act
+- "Calavera (Extended Mix)" // Hardwell, Kura
+- "Kill The Beat" // Dapp
+- "Badman (Torro Torro Remix)" // Autoerotique, Max Styler
+- "Black Beatles (MAKJ Remix)" // MAKJ, Rae Sremmurd
+- "THE DROP" // Gammer
+- "Cook It Up" // TWISTERZ
+- "Bomb A Drop" // Garmiani
+- "I Just Want To (Chuck Lepley Remix)" // DJ Timeline
+- "Crowd High(Origlnal Mix)" // Donny
+- "Overthrow" // HEHVY
+- "The Hum (Original Mix)" // Dimitri Vegas & Like Mike, Ummet Ozcan
+- "Five Hours" // Deorro
+- "Seven Nation Army (Ben Callahan Remix)" // Ben Callahan, The White Stripes
+- "Flashlight" // R3HAB, Deorro
+
+### 京韵大鼓-骆玉笙 (3149003)
+- "子期听琴" // 骆玉笙
+- "丑末寅初" // 骆玉笙
+- "重整河山待后生" // 骆玉笙
+- "碧天云外" // 骆玉笙
+- "红梅阁" // 骆玉笙
+- "俞伯牙摔琴" // 骆玉笙
+- "祭晴雯" // 骆玉笙
+- "文人与酒" // 骆玉笙
+- "和氏璧" // 骆玉笙
+- "击鼓骂曹" // 骆玉笙
+- "剑阁闻铃" // 骆玉笙
+- "风雨归舟" // 骆玉笙
+- "卧薪尝胆" // 骆玉笙
+- "将相和" // 骆玉笙
+
+### VOA慢速英语听力合集 (70189750)
+- "Affirmative action in admissions" // 英语听力
+- "Entrance examinations" // 英语听力
+- "Programs are needed to help illiterate women learn" // 英语听力
+- "I Am Malala" // 英语听力
+- "Teaching children music doesn't make them smarter" // 英语听力
+- "Security risks in the southern Afghan Province of Kandahar" // 英语听力
+- "IMF Lowers Its Outlook for World Economy" // 英语听力
+- "Wealthy Foreigners Buy Their Way to US Citizenship" // 英语听力
+- "Businesses are structured in different ways" // 英语听力
+- "EU May Help Mineral Exporters from Eastern Congo" // 英语听力
+- "Rethink Economic Approach for Least Developed Countries" // 英语听力
+- "The World Bank expects the international economy to perform better" // 英语听力
+- "Restrict Pesticides to Save Bees" // 英语听力
+- "Farmers in the United States focus on immigration reform" // 英语听力
+- "Eco City Farms" // 英语听力
+- "Cassava diseases in Africa" // 英语听力
+- "Building a Windbreak to Protect Crops" // 英语听力
+- "A Flower in Winter：The Story of the Poinsettia" // 英语听力
+- "The Central African Republic need seeds and tools" // 英语听力
+- "Americans continue to react to the decision in the murder trial of George Zimmerman" // 英语听力
+- "An American military judge sentenced Army Private Bradley Manning to 35 years in prison for espionage" // 英语听力
+- "The attack at Washington's Navy Yard" // 英语听力
+- "Rights Groups Question U.S. Drone Strikes" // 英语听力
+- "Working to Fight Climate Change" // 英语听力
+- "Group Reports on US Intelligence-Gathering" // 英语听力
+- "A lawyer for an Indian diplomat asked a court in the United States to dismiss immigration" // 英语听力
+- "Ban Ki-moon has appealed for international action to stop religious violence in the Central African Republic" // 英语听力
+- "World Digital Library" // 英语听力
+- "Africa Attracting Hi-Tech Companies" // 英语听力
+- "Voyager 1 is the first spacecraft to reach interstellar space" // 英语听力
+- "Uganda Looks to Outsourcing to Creat Jobs" // 英语听力
+- "Vietnam's Digital Dreams Held Back by Malware Epidemic" // 英语听力
+- "Three university students in Uganda have created WinSenga" // 英语听力
+- "Facebook and Google purchased two India-based technology start-up companies" // 英语听力
+- "Memory loss" // 英语听力
+- "Alcohol Drinking" // 英语听力
+- "Women In Rich Countries Live Longer" // 英语听力
+- "Telemedicine" // 英语听力
+- "Influenza Virus" // 英语听力
+- "Prolonged Exposure Therapy" // 英语听力
+
+### 电影经典台词对白，英语口语练习。 (2160166458)
+- "Charlie's Last Letter" // Michael Brook
+- "Tears In Rain" // Vangelis
+- "Main Title" // Mark Mancina
+- "Royale With Cheese" // Samuel L. Jackson, John Travolta
+- "Personality Goes a Long Way" // Samuel L. Jackson, John Travolta
+- "Play It Sam... Play "As Time Goes By"" // Max Steiner
+- "Hal 9000 [Dialogue Montage]" // Various Artists
+- ""Gatsby Believed In The Green Light"" // Craig Armstrong
+- "Invited" // Justin Hurwitz
+- "Diary of a Taxi Driver" // Bernard Herrmann, Robert DeNiro
+- "The Burning Heart" // Hans Zimmer
+- "Introduction to Romeo" // Nellee Hooper
+- "Monologue 1" // John Cale
+- "Monologue 3" // John Cale
+- "Bright Star" // Mark Bradshaw
+- "Yearning" // Mark Bradshaw
+- "La Belle Dame Sans Merci" // Ben Whishaw
+- "'City College'" // Marion McPherson
+- "'Center of Attention'" // julie
+- "Poem: As I Look Back" // Johnny Depp
+- "Poem: Goodbye America" // Johnny Depp
+- "Muppets" // Harry, Barry & Gary
+- "It's Kosher" // Tom & Nick
+- "Guns 4 Show Knives 4 a Pro" // Ed & Soap
+- "Nemesis" // Alan Ford
+- ""Sausage & Beans"" // Score
+- ""No School Like The Old School"" // Score
+- "Opening Titles/Polaroid Fades" // David Julyan
+- "Everybody Be Cool" // George Clooney
+- "Kill the Band" // Dialogue spoken by Tom Savini
+- "Bohemiath" // Steven Wright
+- "Rock Flock Of Five" // Steven Wright
+- "Let's Get A Taco" // Tim Roth, Harvey Keitel
+- "And Now Little Green Bag..." // Steven Wright
+- "Melanie, Simone And Sheronda" // Samuel L. Jackson
+- "Just Ask Melanie" // Samuel L. Jackson
+- "Stuntman Mike" // Various Artists
+- "Sneaky Schultz and the Demise of Sharp" // Don Straud
+- "Stephen the Poker Player" // Samuel L. Jackson
+- "Hildi's Hot Box" // Samuel L. Jackson
+
+### BBC纪录片泛听 (64725581)
+- "奇妙岛屿 01" // 英语听力
+- "奇妙岛屿 12" // 英语听力
+- "奇妙岛屿 23" // 英语听力
+- "无尽汪洋 08" // 英语听力
+- "无尽汪洋 19" // 英语听力
+- "漂流者 06" // 英语听力
+- "漂流者 17" // 英语听力
+- "漂流者 28" // 英语听力
+- "火山列岛 08" // 英语听力
+- "火山列岛 19" // 英语听力
+- "脆弱天堂 09" // 英语听力
+- "脆弱天堂 22" // 英语听力
+- "海洋岛屿 10" // 英语听力
+- "海洋岛屿 21" // 英语听力
+- "海洋岛屿 32" // 英语听力
+- "伊莎贝拉与玛格丽特8" // 英语听力
+- "伊莎贝拉与玛格丽特19" // 英语听力
+- "伊莎贝拉与玛格丽特30" // 英语听力
+- "伊莎贝拉与玛格丽特41" // 英语听力
+- "玛蒂尔达和埃莉诺13" // 英语听力
+- "玛蒂尔达和埃莉诺24" // 英语听力
+- "玛蒂尔达和埃莉诺35" // 英语听力
+- "玛蒂尔达和埃莉诺46" // 英语听力
+- "想象废墟" // 英语听力
+- "伦敦街头也是剧院" // 英语听力
+- "泛滥之谜 08" // 英语听力
+- "泛滥之谜 19" // 英语听力
+- "鳄与法老之乡 05" // 英语听力
+- "鳄与法老之乡 16" // 英语听力
+- "圣十字架宫1" // 英语听力
+- "圣十字架宫12" // 英语听力
+- "圣十字架宫23" // 英语听力
+- "圣十字架宫34" // 英语听力
+- "温莎城堡2" // 英语听力
+- "温莎城堡13" // 英语听力
+- "温莎城堡24" // 英语听力
+- "温莎城堡35" // 英语听力
+- "温莎城堡46" // 英语听力
+- "白金汉宫10" // 英语听力
+- "白金汉宫21" // 英语听力
+
+### 『BBC纪录片』英国史 (555825339)
+- "Beginnings英国起源(1)" // 英语听力
+- "Beginnings英国起源(5)" // 英语听力
+- "Beginnings英国起源(9)" // 英语听力
+- "Beginnings英国起源(13)" // 英语听力
+- "Beginnings英国起源(17)" // 英语听力
+- "Beginnings英国起源(21)" // 英语听力
+- "Beginnings英国起源(25)" // 英语听力
+- "Beginnings英国起源(29)" // 英语听力
+- "Beginnings英国起源(33)" // 英语听力
+- "Beginnings英国起源(37)" // 英语听力
+- "Beginnings英国起源(41)" // 英语听力
+- "Conquest帝国征程(3)" // 英语听力
+- "Conquest帝国征程(7)" // 英语听力
+- "Conquest帝国征程(11)" // 英语听力
+- "Conquest帝国征程(15)" // 英语听力
+- "Conquest帝国征程(19)" // 英语听力
+- "Conquest帝国征程(23)" // 英语听力
+- "中古时期英国3" // 英语听力
+- "中古时期英国7" // 英语听力
+- "中古时期英国11" // 英语听力
+- "中古时期英国15" // 英语听力
+- "中古时期英国19" // 英语听力
+- "中古时期英国23" // 英语听力
+- "中古时期英国27" // 英语听力
+- "中古时期英国31" // 英语听力
+- "中古时期英国35" // 英语听力
+- "中古时期英国39" // 英语听力
+- "中古时期英国43" // 英语听力
+- "帝国征程25" // 英语听力
+- "帝国征程29" // 英语听力
+- "帝国征程33" // 英语听力
+- "帝国征程37" // 英语听力
+- "帝国征程43" // 英语听力
+- "帝国征程47" // 英语听力
+- "帝国征程51" // 英语听力
+- "英国民族3" // 英语听力
+- "英国民族7" // 英语听力
+- "英国民族11" // 英语听力
+- "英国民族15" // 英语听力
+- "英国民族19" // 英语听力
+
+### 优雅英式英语朗读 (2068079160)
+- "The Song Of Wandering Aengus By WB Yeats. Alexander Borodin-Symphony No 2 in B minor Op5 3rdmov Andante" // Dervla Kirwan
+- "When We Two Parted by Lord Byron. Tchakovosky - Symphony No.5 - 2nd Movement (excerpt)." // Brian Cox
+- "Friendship by Elizabeth Jennings. Beethoven - Piano Concerto No.5 - 2nd Movement (excerpt)." // Alison Steadman
+- "Endymion By Henry Wadsworth Longfellow" // Terence Stamp
+- "Warning By Jenny Joseph" // Helena Bonham Carter
+- "Ecclesiastes 3: 1-8 (King James Version). Attributed to King Solomon. Vivaldi - Concerto ‘In Due Cori’ - 2nd movement (excerpt)." // Geoffrey Palmer
+- "Sporting Gazette – Pastimes Edition - Part 4" // Cast, Geoffrey Palmer, Cheryl Campbell, Prunella Scales, Richard Johnson, Hugh Laurie, Not Applicable
+- "If by Rudyard Kipling. Verdi - La Forza Del Destino (excerpt)." // Martin Shaw
+- "Love and Friendship By Emily Bronte. Ludwig van Beethoven- Minuet in G" // Maureen Lipman
+- "On The Balcony by D.H. Lawrence. Grieg - Last Spring 2 Elegiac Meleodys (excerpt)." // Anthony Head
+- "The Song Of Solomon" // Michael Hoppé
+- "Business Girls by John Betjeman. Satie - Gymnopedie No.2 (excerpt)." // Joanna Lumley
+- "Sonnet 116 by William Shakespeare. Mahler - Symphony No.3 - 6th Movement (excerpt)." // Lennie James
+- "Do Not Stand At My Grave And Weep by Mary Frye. Tchaikovosky - Variations on a Rocco Theme Op.33 (excerpt)." // Miriam Margolyes
+- "Sonnet 43" // Marius De Vries, Siân Phillips
+- "How Do I Love Thee?" // Michael Hoppé
+- "The Apache Wedding Prayer" // Michael Hoppé
+- "The Fairies By William Allingham. Leo Delibes- Coppelia Waltz Of The Hours" // Dervla Kirwan
+- "Sonnet 18" // Michael Hoppé
+- "Bright Star" // Mark Bradshaw
+- "Letters" // Mark Bradshaw
+- "A Dream Within A Dream By Edgar Allen Poe" // Terence Stamp
+- "A Visit From St Nicholas By Anon. Stephen Darrell Smith- Christmas Spirit" // Dervla Kirwan
+- "To Autumn by John Keats. Borodin - Symphony No.2 - 3rd Movement (excerpt)." // Ben Whishaw
+- "Sonnets From The Portuguese by Elizabeth Barrett Browning. Mozart - Symphony No.50 - 3rd Movement (excerpt)." // Lindsay Duncan
+- "Silver by Walter de la Mare. Chopin - Nocturne in C sharp minor (excerpt)." // Miriam Margolyes
+- "Home Thoughts From Abroad by Robert Browning. Dvorak - Symphony No.9 2nd Movement (excerpt)." // Geoffrey Palmer
+- "Ode To A Nightingale" // Mark Bradshaw
+- "No One So Much As You" // Eve Karpf
+- "On Marriage By Khalil Gibran" // Meryl Streep
+- "Choice Of Three, A" // Alex Turner
+- "Flat of Angles, Pt. 1" // Benedict Cumberbatch
+- "Flat Of Angles (Pt.2)" // Benedict Cumberbatch
+- "Flat of Angles, Pt. 3" // Benedict Cumberbatch
+- "Flat of Angels, Pt. 4" // Benedict Cumberbatch
+- "Ode To A Nightingale By John Keats. Gustav Mahler-Symphony No 5 in C sharp, 4th mov, ‘Death In Venice’" // Benedict Cumberbatch
+- "Enchanted Tales" // Audrey Hepburn
+- "Lake Isle of Innisfree" // Bill Douglas
+- "A Sonnet Of The Moon" // Michael Hoppé
+- "To Celia" // David Shaw-Parker
+
+### 念念有词丨国产独立音乐念白精选 (394173309)
+- "流向东" // 厨子和戏子
+- "灰" // Whle
+- "春风" // 海朋森
+- "Hi There" // 康士坦的变化球
+- "垂死的岁末" // 惘闻
+- "二月的素描与光" // 低苦艾
+- "阳光中的向日葵（Live）" // 野外合作社
+- "我有一颗苹果 Hide-and-Go-Seek" // 郭采洁
+- "朋友，前方就靠岸了" // 嘿！！！
+- "我们的世界" // 力轩, 朱七, 小皮
+- "今日青年" // 痛仰乐队
+- "华尔兹" // 孤独的利里（Lonely Leary）
+- "梦" // 翟小树
+- "活着" // 王榆钧与时间乐队
+- "退潮" // 梦马乐队, 海风
+- "有人说" // 海朋森
+- "晨昏森林" // 上海彩虹室内合唱团
+- "继续讨论厌烦" // 夏宇愈混乐队
+- "向橘红色的天空叫喊" // 顶楼的马戏团
+- "回忆如同猛兽，我们手无寸铁" // 野岸刊
+- "生命中最美丽的一天" // 痛仰乐队
+- "雨中骄阳(序曲)" // 马雨阳
+- "别离开我" // 刘冬虹与沙子2.0
+- "白" // 熹楚
+- "出路" // 王菲
+- "口供" // 白象
+- "老三" // 小皮
+- "报仇" // 惘闻
+- "妈妈" // 汪峰
+- "房子" // 嘿！！！
+- "一封信" // 嘿！！！
+- "下雨了" // 窦唯, 朝简
+- "天涯路口" // 旅行团乐队
+- "床边故事" // 四枝筆 Four Pens
+- "怪模怪样I" // 刘冬虹与沙子2.0
+- "由衷的感谢" // 李宗盛
+- "星期天的下午" // 陈绮贞
+- "迷失在府桥街" // 还潮
+- "OS安静的生活" // 四月与盒子
+- "你知道么 (朗诵)" // 邵夷贝
+
+### Old School beat自用 (865079426)
+- "GO OUTSIDE THE WALL" // 罗特兰
+- "Luv(sic.) Part 2 (Instrumental)" // Nujabes
+- "If I Ruled The World (Instrumental)" // Nas, Lauryn Hill
+- "It Was A Good Day (instrumental version)" // Ice Cube
+- "I Can (Instrumental)" // Nas
+- "Twinz (Deep Cover 98) (Instrumental)" // Big Pun, Fat Joe
+- "East Coast/West Coast Killas - album instrumental" // Group Therapy
+- "I Wanna Get High (Instrumental)" // Cypress Hill
+- "I Wish I Knew (How It Would Feel To Be Free)" // Billy Taylor Trio
+- "99 Problems (Instrumental)" // JAY-Z
+- "California Love Instrumental" // 2Pac
+- "Wir Reiten Ein (Instrumental)" // DCVDNS
+- "24's (Instrumental)" // RichGirl, Bun B
+- "We Be Clubbin' (Clark World Remix) (Instrumental)" // Ice Cube
+- "Can't Forget About You (Instrumental)" // Chrisette Michele, Nas
+- "Forever (Instrumental)" // Eminem, Drake, Kanye West, Lil Wayne
+- "California Love [Instrumental]" // 2Pac, Dr. Dre, Roger Troutman
+- "O.P.P. (Instrumental)" // Naughty by Nature
+- "Cold As Ice (Instrumental)" // M.O.P.
+- "Round and Round (Instrumental Remix)" // Funky DL
+- "Why R U (Instrumental)" // Amerie
+- "Boom (instrumental)" // DJ Premier
+- "Respect (radio edit)" // Alliance Ethnik, Vinia Mojica
+- "扑火" // 陈小春
+- "Sing For The Moment (Instrumental)" // Eminem
+- "Behind Closed Doors (Instrumental)" // Pharoahe Monch
+- "When I'm Gone (Instrumental)" // Eminem
+- "Arbeit Ist Out (Instrumental)" // Shindy
+- "CoCo (Instrumental)" // orrwell
+- "I Love Hip Hop" // DJ Cam
+- "Hard Knock Life" // JAY-Z
+- "One Time 4 the Lyricist (Instrumental)" // Big Twan
+- "Who Shot Ya? (Instrumental)" // The Notorious B.I.G.
+- "Rakim-Been A Long" // DJ Premier
+- "Method Man (Instrumental)" // Wu-Tang Clan
+- "Real Hip Hop (instrumental)" // DJ Premier
+- "Keep It Thoro (Instrumental)" // Prodigy of Mobb Deep
+- "The Most Sadistic" // Necro
+- "You Know How We Do It (Instrumental)" // Ice Cube
+- "Bang Bang (Instrumental Version)" // Dr. Dre
+
+## Task
+Based on the above data, produce a complete music taste profile in Chinese (简体中文). Follow this structure:
+
+```markdown
+# My Music Taste
+
+## Genres I Love
+- Genre1 / Subgenre description (key artists)
+- Genre2 / Subgenre description (key artists)
+...
+
+## What I Avoid
+- (infer from absence patterns or explicit playlist themes)
+
+## Favorite Artists
+- Artist Name (context: why, which playlist)
+
+## Favorite Mood-to-Music Mapping
+- Mood → genres/artists
+
+## Listening Patterns
+- Time-based or context-based patterns if discernible
+```
+
+IMPORTANT:
+1. Be specific about Chinese music subgenres (Cantopop, Chinese indie rock, Taiwanese rock, Chinese rap etc.)
+2. Note the special role of 伍佰 & China Blue — clearly a major influence
+3. Note the huge 陈奕迅 collection (92 tracks in Cantopop playlist)
+4. The "♡" playlist (208 tracks) is mostly lo-fi hip hop / chill beats — this is their comfort/relaxation music
+5. Note the Hotel Books spoken-word emo obsession ("我是Plan B" is entirely Hotel Books)
+6. 张国荣 has 136 tracks in the "眉目如画" playlist — massive superfan
+7. Provide ALL output in Chinese (简体中文), but keep artist/song names in original language

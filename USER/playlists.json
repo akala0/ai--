@@ -1,0 +1,22 @@
+{
+  "morning": [
+    { "title": "What a Wonderful World", "artist": "Louis Armstrong" },
+    { "title": "Fly Me to the Moon", "artist": "Frank Sinatra" },
+    { "title": "Sunny", "artist": "Boney M." }
+  ],
+  "focus": [
+    { "title": "Lofi Hip Hop Beats", "artist": "Various" },
+    { "title": "Peace Piece", "artist": "Bill Evans" }
+  ],
+  "energy": [
+    { "title": "September", "artist": "Earth, Wind & Fire" },
+    { "title": "Dancing Queen", "artist": "ABBA" },
+    { "title": "Uptown Funk", "artist": "Mark Ronson ft. Bruno Mars" },
+    { "title": "Dynamite", "artist": "BTS" }
+  ],
+  "evening": [
+    { "title": "The Girl from Ipanema", "artist": "Stan Getz & João Gilberto" },
+    { "title": "Corcovado", "artist": "Antonio Carlos Jobim" },
+    { "title": "A Case of You", "artist": "Joni Mitchell" }
+  ]
+}

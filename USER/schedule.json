@@ -1,0 +1,41 @@
+{
+  "_meta": "Auto-generated from routines.md + mood-rules.md. Do not hand-edit — re-run POST /api/settings/schedule/regenerate.",
+  "_generated_at": "2026-05-24T18:39:43.224Z",
+  "sessions": [
+    {
+      "name": "morning-gentle",
+      "cron": "0 7 * * 1-5",
+      "description": "Weekday gentle wake-up. Low energy, warm acoustic or soft piano to ease into the morning. Nothing above 90 BPM. Think Nick Drake, Sufjan Stevens, or solo piano — the goal is a soft landing into the day."
+    },
+    {
+      "name": "weekend-morning",
+      "cron": "0 9 * * 0,6",
+      "description": "Weekend late wake-up with easy listening. Leisurely tempo, sunny vibes — blend of folk-pop and soft rock. Jack Johnson, Norah Jones, The Lumineers territory. Let Saturday/Sunday morning feel unhurried."
+    },
+    {
+      "name": "morning-focus",
+      "cron": "0 9 * * 1-5",
+      "description": "Weekday deep-focus block. Lo-fi hip-hop, instrumental jazz, ambient electronia with no lyrics. Nujabes, Tycho, Bill Evans trio. Maintains flow state through the late-morning productivity window until lunch."
+    },
+    {
+      "name": "afternoon-boost",
+      "cron": "0 15 * * 1-5",
+      "description": "Weekday afternoon energy lift. Monday gets high-energy funk/K-pop to fight the blues, Friday gets disco/80s pop for celebration mode. Other weekdays: uptempo but not distracting. Stevie Wonder, Daft Punk, Parcels — the 2pm slump antidote."
+    },
+    {
+      "name": "evening-discover",
+      "cron": "0 20 * * *",
+      "description": "Prime-time music discovery on weekdays, social upbeat on weekends. Weekdays: surf new releases, genre deep dives, DJ-curated finds. Weekends: danceable, social energy — disco, house, indie dance. Khruangbin, Jungle, L'Impératrice territory."
+    },
+    {
+      "name": "night-quiet",
+      "cron": "0 22 * * *",
+      "description": "Night wind-down — instrumental only, no vocals. Ambient, neoclassical, slow piano. Max Richter, Olafur Arnalds, Nils Frahm. Tempo under 70 BPM. Creates a calm container for reading or sleep prep."
+    },
+    {
+      "name": "midnight-refill",
+      "cron": "0 0 * * *",
+      "description": "Daily auto-refill and playlist rotation. Resets the track pool, refreshes session state, and clears played history. Silent maintenance slot — no music plays."
+    }
+  ]
+}
